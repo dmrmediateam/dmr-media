@@ -22,7 +22,17 @@ const STATS: StatBandItem[] = [
 ]
 
 /** Social proof under the quiz, modeled on /landing/marketing-agency. */
-export default function QuizProof({ onStart }: { onStart: () => void }) {
+type ClosingCopy = { eyebrow: string; title: string; body: string; ctaLabel: string }
+
+const DEFAULT_CLOSING: ClosingCopy = {
+  eyebrow: '60 seconds',
+  title: 'Find out where your next $10M is coming from',
+  body: 'Answer eight quick questions and get a roadmap tailored to your stage, your market, and your answers.',
+  ctaLabel: 'Start the quiz',
+}
+
+/** `closing` swaps the copy of the last call to action (e.g. the 2027 quiz page). */
+export default function QuizProof({ onStart, closing = DEFAULT_CLOSING }: { onStart: () => void; closing?: ClosingCopy }) {
   return (
     <>
       <StatBand stats={STATS} />
@@ -78,19 +88,19 @@ export default function QuizProof({ onStart }: { onStart: () => void }) {
 
       {/* Closing call to action: opens the quiz popup */}
       <section className="border-t border-[var(--color-ink-200)] bg-[var(--surface-base)] px-4 py-20 text-center sm:px-6 md:py-28">
-        <p className="gg-eyebrow gg-eyebrow--strong">60 seconds</p>
+        <p className="gg-eyebrow gg-eyebrow--strong">{closing.eyebrow}</p>
         <h2 className="gg-display mx-auto mt-4 max-w-3xl text-[2.2rem] font-light leading-[1.08] tracking-tight sm:text-5xl">
-          Find out where your next $10M is coming from
+          {closing.title}
         </h2>
         <p className="gg-body gg-body-lg mx-auto mt-5 max-w-xl">
-          Answer eight quick questions and get a roadmap tailored to your stage, your market, and your answers.
+          {closing.body}
         </p>
         <button
           type="button"
           onClick={onStart}
           className="mt-9 inline-flex min-h-[60px] w-full max-w-sm items-center justify-center gap-2 rounded-full bg-[var(--color-off-black)] px-10 ![font-family:var(--font-inter),ui-sans-serif,system-ui,sans-serif] text-base font-semibold !text-white shadow-[0_16px_40px_-16px_rgba(15,15,15,0.6)] [&_*]:![font-family:var(--font-inter),ui-sans-serif,system-ui,sans-serif] transition-transform hover:-translate-y-0.5 motion-reduce:transition-none sm:w-auto"
         >
-          Start the quiz <span aria-hidden className="!text-white">→</span>
+          {closing.ctaLabel} <span aria-hidden className="!text-white">→</span>
         </button>
       </section>
     </>
