@@ -22,7 +22,7 @@ import { getStoredUTMParams, trackApplicationConversion } from '@/lib/utmTrackin
 const FORM_NAME = 'lead-quiz'
 /** Choice questions, then the 1-10 commitment scale, then contact details. */
 const TOTAL_STEPS = QUESTIONS.length + 2
-const GUIDE = { name: 'Andrew Rohm', role: 'Founder, DMR Media', photo: '/images/team/andrew-rohm-avatar.webp' }
+const GUIDE = { name: 'Andrew Rohm', role: 'Founder, DMR Media', photo: '/images/team/andrew-rohm-quiz-avatar.webp' }
 
 type Draft = Omit<QuizAnswers, 'commitment'> & { commitment: number | null }
 

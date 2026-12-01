@@ -50,7 +50,7 @@ export default function Quiz2027Page() {
 
           <div className="mt-6 flex items-center justify-center gap-3">
             <div className="relative h-10 w-10 overflow-hidden rounded-full border-2 border-white shadow-sm">
-              <Image src="/images/team/andrew-rohm-avatar.webp" alt="" fill sizes="40px" className="object-cover" />
+              <Image src="/images/team/andrew-rohm-quiz-avatar.webp" alt="" fill sizes="40px" className="object-cover" />
             </div>
             <p className="gg-body text-left !text-xs !leading-snug !text-[var(--gg-text-muted)]">
               8 quick questions with Andrew Rohm,
