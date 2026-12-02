@@ -5,10 +5,16 @@
  * `content_name` is the Cal namespace (the event slug, e.g. "quiz-guidance",
  * "marketing-discussion", "2-week-trial") so Meta custom conversions can split
  * bookings by event type with an event-parameter rule. No personal data is sent.
+ *
+ * `redirectTo` (optional) sends the visitor to a post-booking page after the
+ * pixel fires. Cal.com's free plan can't redirect, so the embed does it here.
  */
 const trackedBookings = new Set<string>()
 
-export function trackCalBookings(namespace: string) {
+/** Long enough for the pixel request to leave before the page changes. */
+const REDIRECT_DELAY_MS = 1200
+
+export function trackCalBookings(namespace: string, options: { redirectTo?: string } = {}) {
   const w = window as any
   w.Cal.ns[namespace]('on', {
     action: 'bookingSuccessfulV2',
@@ -24,6 +30,11 @@ export function trackCalBookings(namespace: string) {
         { content_name: namespace, content_category: 'cal_booking' },
         uid ? { eventID: `cal-${uid}` } : undefined
       )
+
+      if (options.redirectTo) {
+        const target = options.redirectTo
+        window.setTimeout(() => window.location.assign(target), REDIRECT_DELAY_MS)
+      }
     },
   })
 }

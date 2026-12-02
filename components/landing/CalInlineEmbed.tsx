@@ -11,15 +11,19 @@ import { trackCalBookings } from '@/lib/landing/cal-booking-tracking'
  * /landing form (sessionStorage, never the URL). `calLink` picks the event
  * (default "marketing-discussion"; the quiz results use "quiz-guidance").
  * `notes` replaces the default "Website: …" note, e.g. with quiz results.
+ * After a booking, visitors go to `redirectAfterBooking` (the post-booking
+ * page by default); pass null to stay on the page.
  */
 export default function CalInlineEmbed({
   notes,
   className = '',
   calLink = 'andrew-rohm/marketing-discussion',
+  redirectAfterBooking = '/landing/thank-you-cal',
 }: {
   notes?: string
   className?: string
   calLink?: string
+  redirectAfterBooking?: string | null
 }) {
   const calInitialized = useRef(false)
   const CAL_NAMESPACE = calLink.split('/').pop() || 'marketing-discussion'
@@ -87,8 +91,8 @@ export default function CalInlineEmbed({
     })
 
     w.Cal.ns[CAL_NAMESPACE]('ui', { theme: 'light', hideEventTypeDetails: false, layout: 'month_view' })
-    trackCalBookings(CAL_NAMESPACE)
-  },[notes, calLink, CAL_NAMESPACE, CAL_ELEMENT_ID])
+    trackCalBookings(CAL_NAMESPACE, { redirectTo: redirectAfterBooking ?? undefined })
+  }, [notes, calLink, CAL_NAMESPACE, CAL_ELEMENT_ID, redirectAfterBooking])
 
   return <div id={CAL_ELEMENT_ID} style={{ width: '100%', height: '100%', overflow: 'auto' }} className={`min-h-[720px] ${className}`} />
 }

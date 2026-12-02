@@ -7,7 +7,7 @@ import { SeoReveal } from '@/app/seo-optimization/SeoReveal';
 import AwardBadgeRow from '@/components/AwardBadgeRow';
 import { ALEXA_DEVANEY_BADGES, DESIGNRUSH_NOMINEE_BADGE } from '@/lib/award-badges';
 
-const TOP_WEBSITES = [
+export const TOP_WEBSITES = [
   {
     id: 'alexa-devaney',
     name: 'AlexaDevaney.com',
