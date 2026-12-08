@@ -61,7 +61,7 @@ export const contentRegistry: ContentEntry[] = [
     description:
       'Get in touch with DMR Media. Schedule a strategy call or send us a message about your luxury real estate marketing goals.',
     publishDate: '2024-06-01',
-    modifiedDate: '2025-11-01',
+    modifiedDate: '2026-12-08',
     category: 'Contact',
     tags: ['contact', 'strategy call', 'real estate marketing'],
     priority: 0.8,
