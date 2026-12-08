@@ -9,6 +9,7 @@ import SeoWebsiteExamplesHorizontalScroll from '@/components/SeoWebsiteExamplesH
 import ClientLogosSlider from '@/components/ClientLogosSlider'
 import VideoTestimonials from '@/components/VideoTestimonials'
 import ServiceStats from '@/components/service/ServiceStats'
+import GoogleAdsRoiCalculator from '@/components/service/GoogleAdsRoiCalculator'
 import Testimonials from '@/components/Testimonials'
 import { SeoLandingStickyPrimaryCta } from '@/components/SeoLandingHeroPrimaryCta'
 import {
@@ -213,6 +214,8 @@ export default function GoogleAdsManagementPageContent() {
           </div>
         </div>
       </section>
+
+      <GoogleAdsRoiCalculator onApply={openApplyModal} />
 
       <section
         className="scroll-mt-24 border-b border-[var(--color-ink-200)] bg-[var(--surface-base)] py-[var(--seo-section-y)]"
