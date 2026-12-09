@@ -56,8 +56,13 @@ const inputClass =
 
 const titleClass = 'font-sans text-[1.35rem] font-semibold leading-snug tracking-tight !text-[var(--color-off-black)] sm:text-2xl'
 
-/** The quiz as a Wix-style popup: a guide avatar over a white card, one question at a time. */
-export default function LeadQuiz({ open, onClose }: { open: boolean; onClose: () => void }) {
+/**
+ * The quiz as a Wix-style popup: a guide avatar over a white card, one question at a time.
+ * `variant` (e.g. "upmarket") is for alternate-angle copies of the quiz page: their leads
+ * report the general page as the submission page, tagged `?quiz_variant=…`, so the CRM
+ * and every quiz flow treat them as lead-quiz leads.
+ */
+export default function LeadQuiz({ open, onClose, variant }: { open: boolean; onClose: () => void; variant?: string }) {
   const router = useRouter()
   const formRef = useRef<HTMLFormElement>(null)
   const cardRef = useRef<HTMLDivElement>(null)
@@ -125,8 +130,19 @@ export default function LeadQuiz({ open, onClose }: { open: boolean; onClose: ()
     const answers: QuizAnswers = { ...draft, commitment: draft.commitment ?? 5 }
     const stage = stageFor(answers.volume)
     const { name, firstName, lastName } = splitFullName(contact.fullName)
-    const submissionPage = `${window.location.pathname}${window.location.search}`
-    const utm = getStoredUTMParams()
+    const submissionPage = variant
+      ? (() => {
+          const params = new URLSearchParams(window.location.search)
+          params.set('quiz_variant', variant)
+          return `/landing/lead-quiz?${params.toString()}`
+        })()
+      : `${window.location.pathname}${window.location.search}`
+    const storedUtm = getStoredUTMParams()
+    // A variant page reports the general quiz page as its landing page too, so CRM fields match.
+    const utm =
+      variant && storedUtm.landing_page?.startsWith(window.location.pathname)
+        ? { ...storedUtm, landing_page: submissionPage }
+        : storedUtm
 
     setSubmitting(true)
     setError('')
