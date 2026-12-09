@@ -17,7 +17,7 @@ import {
   type QuizAnswers,
   type QuizPlan,
 } from '@/lib/landing/lead-quiz'
-import { getStoredUTMParams, trackApplicationConversion } from '@/lib/utmTracking'
+import { getStoredUTMParams, trackQuizLeadConversion } from '@/lib/utmTracking'
 
 const FORM_NAME = 'lead-quiz'
 /** Choice questions, then the 1-10 commitment scale, then contact details. */
@@ -178,7 +178,8 @@ export default function LeadQuiz({ open, onClose }: { open: boolean; onClose: ()
         return
       }
       if (!data.filtered) {
-        trackApplicationConversion({ form_name: FORM_NAME, submission_page: submissionPage, quiz_stage: stage, ...utm })
+        // Meta Lead with a value by revenue tier ($0 / $10 / $100 / $250), once per visit.
+        trackQuizLeadConversion(stage, { form_name: FORM_NAME, submission_page: submissionPage, quiz_stage: stage, ...utm })
       }
       saveQuizAnswers(answers)
       saveQuizPlan(data.plan ?? null)

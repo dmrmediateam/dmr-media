@@ -199,6 +199,66 @@ export function trackApplicationConversion(additionalData: Record<string, unknow
 }
 
 /**
+ * Meta Lead value per lead-quiz stage (revenue tier), so Meta can bid on lead quality.
+ * Foundation (under $5M) still counts as a lead, at $0.
+ */
+export const QUIZ_LEAD_VALUES: Record<string, number> = {
+  foundation: 0, // Under $5M
+  consistency: 10, // $5M to $20M
+  scaling: 100, // $20M to $40M
+  'brand-building': 250, // $40M+
+}
+
+const QUIZ_LEAD_SENT_KEY = 'dmr_quiz_lead_sent'
+
+/**
+ * Lead-quiz conversion: the same Meta / GA / Google Ads / OpenAI tracking as
+ * trackApplicationConversion, except the Meta Lead carries a USD value by stage
+ * and a content_name of `lead-quiz-{stage}`, and fires only once per visit.
+ * This replaces the quiz's plain Lead, so each quiz lead counts once.
+ */
+export function trackQuizLeadConversion(stage: string, additionalData: Record<string, unknown> = {}): void {
+  if (typeof window === 'undefined') return
+
+  try {
+    if (window.sessionStorage.getItem(QUIZ_LEAD_SENT_KEY)) return
+    window.sessionStorage.setItem(QUIZ_LEAD_SENT_KEY, '1')
+  } catch {
+    // Storage blocked (private mode): fire anyway.
+  }
+
+  const value = QUIZ_LEAD_VALUES[stage] ?? 0
+  const utmParams = getStoredUTMParams()
+  const eventID = `quiz-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`
+
+  const fbq = (window as any).fbq
+  if (fbq) {
+    try {
+      fbq(
+        'track',
+        'Lead',
+        { ...utmParams, ...additionalData, value, currency: 'USD', content_name: `lead-quiz-${stage}` },
+        { eventID }
+      )
+    } catch {
+      // Silently fail if fbq is not available
+    }
+  }
+
+  const gtag = (window as any).gtag
+  if (gtag) {
+    try {
+      gtag('event', 'lead', { ...utmParams, ...additionalData })
+    } catch {
+      // Silently fail if gtag is not available
+    }
+  }
+
+  trackGoogleAdsLeadFormConversion()
+  trackOpenAiLeadCreated(additionalData)
+}
+
+/**
  * Track conversion event with UTM parameters
  */
 export function trackConversion(eventName: string = 'Lead', additionalData: Record<string, any> = {}): void {
