@@ -11,6 +11,14 @@ import HomeBlogSection from '@/components/HomeBlogSection';
 import { getAllBlogPosts } from '@/data/blogPosts';
 import '@/app/styles/homepage-luxury.css';
 import '@/app/landing/google-general/google-general-landing.css';
+import type { Metadata } from 'next';
+
+/** Homepage only: ChatGPT (OpenAI) business profile verification. Title and description come from the root layout. */
+export const metadata: Metadata = {
+  other: {
+    'business-profile-verification': 'rUNc8Uwlp6OKEuU_1GWrREZyYojAAKS2a1nfiRjLzPk',
+  },
+};
 
 export default async function Home() {
   const blogPosts = await getAllBlogPosts();
