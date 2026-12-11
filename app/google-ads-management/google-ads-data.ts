@@ -105,7 +105,7 @@ export const heroCaseStudySlides: SeoHeroCaseStudySlide[] = [
     href: '/case-study/eagan-luxury-real-estate',
     teamName: 'Eagan Luxury Real Estate',
     region: 'St. Petersburg, FL',
-    highlight: '$11M+ closed volume, Q1 2026',
+    highlight: '$10.47M added Volume in 2026 (+40%)',
     image: '/images/EaganCaseStudy/GoogleSearchConsole.png',
     imageAlt: 'Growth trajectory for Eagan Luxury with Google Ads and organic',
   },

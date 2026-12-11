@@ -23,7 +23,7 @@ import type { ChannelLandingConfig } from '@/lib/landing/channel-landing-types'
 const STATS: StatBandItem[] = [
   { value: '#1', label: 'Real Estate Marketing Agency', detail: 'SEMrush & Lister' },
   { value: '41', label: 'leads in 30 days on $1,812 of ad spend', detail: 'Hitchcock Properties' },
-  { value: '$11m+', label: 'closed in Q1 2026 with search & Google Ads', detail: 'Eagan Luxury' },
+  { value: '$10.47M', label: 'added Volume in 2026 (+40%) with search & Google Ads', detail: 'Eagan Luxury' },
   { value: '14-Day', label: 'results guarantee*' },
 ]
 

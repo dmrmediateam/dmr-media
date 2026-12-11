@@ -17,7 +17,7 @@ import {
 const STATS: StatBandItem[] = [
   { value: '88%', label: 'lower cost per lead after we rebuilt the account', detail: 'Hitchcock Properties' },
   { value: '41', label: 'leads in 30 days on $1,812 of ad spend', detail: 'Hitchcock Properties · Apr to May 2026' },
-  { value: '$11m+', label: 'closed in Q1 2026 with search & Google Ads', detail: 'Eagan Luxury · St. Petersburg' },
+  { value: '$10.47M', label: 'added Volume in 2026 (+40%) with search & Google Ads', detail: 'Eagan Luxury · St. Petersburg' },
   { value: '14 days', label: 'to qualified leads, or we refund you everything' },
 ]
 

@@ -357,13 +357,13 @@ export const contentRegistry: ContentEntry[] = [
   },
   {
     slug: '/case-study/eagan-luxury-real-estate',
-    title: 'Eagan Luxury Real Estate — Zero Ranking Loss After Site Consolidation | DMR Media',
+    title: 'Eagan Luxury: $10.47M More in Volume, a 40% Increase | DMR Media',
     description:
-      'Consolidated multiple fragmented websites into a single brand presence with 0 measurable ranking loss and 10% keyword increase. Launched December 2025.',
+      'How DMR Media rebuilt Eagan Luxury\'s 4 websites into one, ran Google Ads on $5,003 for the year, and made Debi Eagan the #1 Realtor in Dolphin Cay on AI search. Result: $10.47M more in Volume, a 40% increase.',
     publishDate: '2025-12-17',
-    modifiedDate: '2026-02-01',
+    modifiedDate: '2026-12-11',
     category: 'Case Study',
-    tags: ['website consolidation', 'SEO migration', 'luxury real estate', 'St. Petersburg'],
+    tags: ['website consolidation', 'Google Ads', 'AI SEO', 'luxury real estate', 'St. Petersburg'],
     priority: 0.75,
     changeFrequency: 'monthly',
   },

@@ -33,9 +33,9 @@ export const FAQ_ITEMS = [
       'We replaced broad PPC with niche Google Search and Performance Max. CPL dropped from $86.36 to $10.46 with 28+ vacation-rental leads per week inside three weeks, with 88% lower lead cost and stronger conversation quality.',
   },
   {
-    question: 'How did Eagan Luxury reach $11M+ closed volume from a standing start?',
+    question: 'How did Eagan Luxury add $10.47M in Volume in a year?',
     answer:
-      'Brand, search, and follow-up launched together: organic visibility, Google Ads, and CRM-ready handoffs aligned to luxury inventory. $11M+ closed volume within three months of go-live.',
+      'We rebuilt their 4 websites into one, ran Google Ads on $5,003 for the year, and made Debi the #1 Realtor in Dolphin Cay on AI search. Eagan Luxury added $10.47M in Volume in 2026, a 40% increase.',
   },
   {
     question: 'How is pricing scoped?',

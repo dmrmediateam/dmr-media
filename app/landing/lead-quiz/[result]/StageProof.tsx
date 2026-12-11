@@ -37,18 +37,18 @@ const STATS: Record<StageSlug, StatBandItem[]> = {
   consistency: [
     { value: '#1', label: 'Real Estate Marketing Agency', detail: 'SEMrush & Lister' },
     { value: '41', label: 'leads in 30 days on $1,812 of ad spend', detail: 'Hitchcock Properties' },
-    { value: '$11m+', label: 'closed in Q1 2026 with search & Google Ads', detail: 'Eagan Luxury' },
+    { value: '$10.47M', label: 'added Volume in 2026 (+40%) with search & Google Ads', detail: 'Eagan Luxury' },
     { value: '5/5', label: 'stars on Trustpilot & Google' },
   ],
   scaling: [
     { value: '#1', label: 'Real Estate Marketing Agency', detail: 'SEMrush & Lister' },
-    { value: '$11m+', label: 'closed in Q1 2026 with search & Google Ads', detail: 'Eagan Luxury' },
+    { value: '$10.47M', label: 'added Volume in 2026 (+40%) with search & Google Ads', detail: 'Eagan Luxury' },
     { value: '41', label: 'leads in 30 days on $1,812 of ad spend', detail: 'Hitchcock Properties' },
     { value: '5/5', label: 'stars on Trustpilot & Google' },
   ],
   'brand-building': [
     { value: '#1', label: 'Real Estate Marketing Agency', detail: 'SEMrush & Lister' },
-    { value: '$11m+', label: 'closed in Q1 2026 with search & Google Ads', detail: 'Eagan Luxury' },
+    { value: '$10.47M', label: 'added Volume in 2026 (+40%) with search & Google Ads', detail: 'Eagan Luxury' },
     { value: '3 of 3', label: 'AI tools name our client first', detail: 'Eagan Luxury' },
     { value: '5/5', label: 'stars on Trustpilot & Google' },
   ],
@@ -90,7 +90,7 @@ const PROOF: Record<StageSlug, Proof> = {
   },
   scaling: {
     eyebrow: 'Proof · Eagan Luxury, St. Petersburg',
-    title: 'SEO + Google Ads, $11m+ closed in a quarter',
+    title: 'SEO + Google Ads, $10.47M more Volume in 2026',
     body: 'Search traffic from Google Search Console for eaganluxury.com, with Google Ads running alongside.',
     image: {
       src: '/images/EaganCaseStudy/GoogleSearchConsole.png',
@@ -100,7 +100,7 @@ const PROOF: Record<StageSlug, Proof> = {
       pan: 'min-w-[640px]',
     },
     tiles: [
-      { value: '$11m+', label: 'closed in Q1 2026' },
+      { value: '$10.47M', label: 'more Volume in 2026 (+40%)' },
       { value: '3 of 3', label: 'AI tools name her first' },
     ],
   },
@@ -115,7 +115,7 @@ const PROOF: Record<StageSlug, Proof> = {
       alt: 'Google AI Overview for "best realtor in dolphin cay st petersburg" naming Deborah Eagan of Eagan Luxury',
     },
     tiles: [
-      { value: '$11m+', label: 'closed in Q1 2026' },
+      { value: '$10.47M', label: 'more Volume in 2026 (+40%)' },
       { value: '3 of 3', label: 'AI tools name her first' },
     ],
   },

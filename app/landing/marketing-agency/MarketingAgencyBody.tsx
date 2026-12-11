@@ -24,7 +24,7 @@ import type { ChannelLandingConfig } from '@/lib/landing/channel-landing-types'
 
 const STATS: StatBandItem[] = [
   { value: '#1', label: 'Real Estate Marketing Agency', detail: 'SEMrush & Lister' },
-  { value: '$11m+', label: 'closed in Q1 2026 with search & Google Ads', detail: 'Eagan Luxury' },
+  { value: '$10.47M', label: 'added Volume in 2026 (+40%) with search & Google Ads', detail: 'Eagan Luxury' },
   { value: '3×', label: 'DesignRush Design Awards nominations' },
   { value: '14-Day', label: 'results guarantee*' },
 ]
@@ -117,11 +117,11 @@ export function AgencyHero() {
       href="https://www.eaganluxury.com/"
       src="/images/screencapture-eaganluxury-2026-09-04.png"
       alt="Eagan Luxury website home page, built and marketed by DMR Media"
-      caption="Eagan Luxury: website, Google Ads, and SEO by DMR Media, $11m+ closed in Q1 2026"
+      caption="Eagan Luxury: website, Google Ads, and SEO by DMR Media, $10.47M more Volume in 2026"
     >
       <span className="absolute -left-1 top-0 z-10 rounded-2xl border border-[var(--color-ink-200)] bg-white px-4 py-2.5 shadow-[0_14px_30px_-14px_rgba(15,15,15,0.4)]">
-        <span className="gg-display block text-2xl font-light leading-none !text-[var(--color-off-black)] sm:text-3xl">$11m+</span>
-        <span className="gg-body mt-1 block !text-[10px] uppercase !tracking-[0.16em] !text-[var(--gg-text-muted)]">closed · Q1 2026</span>
+        <span className="gg-display block text-2xl font-light leading-none !text-[var(--color-off-black)] sm:text-3xl">$10.47M</span>
+        <span className="gg-body mt-1 block !text-[10px] uppercase !tracking-[0.16em] !text-[var(--gg-text-muted)]">added · 2026</span>
       </span>
       <span className="absolute -bottom-4 right-0 z-10 flex max-w-[16rem] items-start gap-3 rounded-2xl border border-[var(--color-ink-200)] bg-white p-3 shadow-[0_18px_40px_-16px_rgba(15,15,15,0.45)] sm:-right-3 sm:p-4">
         <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[var(--color-off-black)] text-xs !text-white" aria-hidden>
@@ -200,7 +200,7 @@ export default function MarketingAgencyBody({ config }: { config: ChannelLanding
       <FeatureSection id="proof" tone="base">
         <FeatureHeading
           eyebrow="Proof · Eagan Luxury, St. Petersburg"
-          title="One client, every channel, $11m+ closed in a quarter"
+          title="One client, every channel, $10.47M more Volume in 2026"
           body="Website, Google Ads, and SEO run together by our team. Google Search Console for eaganluxury.com."
         />
         <SeoReveal delay={0.08}>
@@ -232,7 +232,7 @@ export default function MarketingAgencyBody({ config }: { config: ChannelLanding
                 </div>
               </div>
               <div className="grid gap-3 sm:min-w-[26rem] sm:grid-cols-3">
-                <Tile value="$11m+" label="closed in Q1 2026" />
+                <Tile value="$10.47M" label="more Volume in 2026 (+40%)" />
                 <Tile value="3 of 3" label="AI tools name her first" />
                 <Tile value="22" label="verified Google ads" />
               </div>

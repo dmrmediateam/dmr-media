@@ -17,9 +17,9 @@ export default function LandingCaseStudies() {
       id: 'eagan-luxury-real-estate',
       title: "Eagan Luxury Real Estate",
       location: 'St. Petersburg, Florida',
-      result: 'Ongoing',
+      result: '$10.47M Added Volume',
       description:
-        'Consolidated multiple fragmented websites into a single, powerful brand presence, launched December 17th with 0 measurable ranking loss and 10% keyword increase.',
+        'Rebuilt 4 static websites into one, then Google Ads and AI SEO. Debi is the #1 Realtor in Dolphin Cay on AI search, and Eagan Luxury added $10.47M in Volume in 2026, a 40% increase.',
       image: '/images/Cities/Stpet.jpg',
     },
     {

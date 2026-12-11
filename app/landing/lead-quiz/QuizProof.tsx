@@ -16,7 +16,7 @@ import {
 
 const STATS: StatBandItem[] = [
   { value: '#1', label: 'Real Estate Marketing Agency', detail: 'SEMrush & Lister' },
-  { value: '$11m+', label: 'closed in Q1 2026 with search & Google Ads', detail: 'Eagan Luxury' },
+  { value: '$10.47M', label: 'added Volume in 2026 (+40%) with search & Google Ads', detail: 'Eagan Luxury' },
   { value: '41', label: 'leads in 30 days on $1,812 of ad spend', detail: 'Hitchcock Properties' },
   { value: '5/5', label: 'stars on Trustpilot & Google' },
 ]
@@ -43,7 +43,7 @@ export default function QuizProof({ onStart, closing = DEFAULT_CLOSING }: { onSt
       <FeatureSection id="proof" tone="base">
         <FeatureHeading
           eyebrow="Proof · Eagan Luxury, St. Petersburg"
-          title="One client, every channel, $11m+ closed in a quarter"
+          title="One client, every channel, $10.47M more Volume in 2026"
           body="Website, Google Ads, and SEO run together by our team. Google Search Console for eaganluxury.com."
         />
         <SeoReveal delay={0.08}>
@@ -75,7 +75,7 @@ export default function QuizProof({ onStart, closing = DEFAULT_CLOSING }: { onSt
                 </div>
               </div>
               <div className="grid gap-3 sm:min-w-[26rem] sm:grid-cols-3">
-                <Tile value="$11m+" label="closed in Q1 2026" />
+                <Tile value="$10.47M" label="more Volume in 2026 (+40%)" />
                 <Tile value="3 of 3" label="AI tools name her first" />
                 <Tile value="22" label="verified Google ads" />
               </div>

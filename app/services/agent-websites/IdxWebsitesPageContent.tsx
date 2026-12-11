@@ -246,7 +246,7 @@ export default function IdxWebsitesPageContent() {
               </div>
               <div className="grid gap-3 sm:min-w-[22rem] sm:grid-cols-2">
                 <Tile value="3 of 3" label="AI tools name her first" />
-                <Tile value="$11m+" label="closed in quarter 1 of 2026" />
+                <Tile value="$10.47M" label="more Volume in 2026 (+40%)" />
               </div>
             </div>
           </Stage>

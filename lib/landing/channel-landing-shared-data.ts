@@ -3,7 +3,7 @@ import type { ChannelLandingCaseStudy } from '@/lib/landing/channel-landing-type
 /** Partner proof lines shared across channel landing pages. */
 export const channelLandingPartnerStats = [
   'Tripled the teams Pipeline in 3 weeks',
-  'Single agent did $11m in Volume within 3 months',
+  'Single agent added $10.47M in Volume in a year (+40%)',
   'Sonoma County Team got 19x organic search traffic',
 ] as const
 
@@ -30,15 +30,15 @@ export const channelLandingCaseStudies: ChannelLandingCaseStudy[] = [
     title: 'Eagan Luxury Real Estate',
     region: 'St. Petersburg, FL',
     badge: '#1 Realtor in Dolphin Cay, FL',
-    metric: '$11M+ closed volume',
+    metric: '$10.47M added Volume',
     summary:
-      'Built brand and search from zero: organic visibility, Google Ads, and follow-up aligned to luxury inventory. $11M+ closed volume within three months of launch.',
+      'Rebuilt 4 static websites into one, then Google Ads and AI SEO: Debi became the #1 Realtor in Dolphin Cay on AI search and Eagan Luxury added $10.47M in Volume in 2026, a 40% increase.',
     image: '/images/Cities/Stpet.jpg',
     imageAlt: 'St. Petersburg, Florida, Eagan Luxury Real Estate market',
     outcomes: [
-      '$11M+ volume within 3 months',
-      '0 to 812 daily impressions',
-      'Home valuation leads under $40 CPL',
+      '$10.47M added Volume in 2026 (+40%)',
+      '#1 Realtor in Dolphin Cay on AI search',
+      'Home valuation leads at $36.93',
     ],
   },
   {

@@ -67,7 +67,7 @@ export const vignetteRealtyData: CaseStudyData = {
       body: [
         `DMR Media Specialists stepped in as an extension of the team — embedded in the business, accountable to real outcomes, and built specifically for the luxury real estate industry.`,
         `We understood immediately what Vignette was dealing with. Smart campaigns with maximize-clicks bidding is a set-it-and-forget-it approach. It looks busy on paper — 587,000+ impressions in May — but there was no intent targeting, no campaign segmentation, and no system to separate tire-kickers from serious buyers.`,
-        `DMR has built Google Ads infrastructure for real estate teams across the country, from Panama City Beach vacation rental specialists to $6.5M luxury listings. We have driven results like an 88% cost-per-lead reduction for Hitchcock Properties and $11M+ in closed volume from zero organic traffic for Eagan Luxury Real Estate. We do not guess. We build systems that convert.`,
+        `DMR has built Google Ads infrastructure for real estate teams across the country, from Panama City Beach vacation rental specialists to $6.5M luxury listings. We have driven results like an 88% cost-per-lead reduction for Hitchcock Properties and $10.47M more Volume in a year for Eagan Luxury Real Estate. We do not guess. We build systems that convert.`,
       ],
     },
     {

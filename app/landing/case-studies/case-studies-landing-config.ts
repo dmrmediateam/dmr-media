@@ -43,7 +43,7 @@ export const caseStudiesLandingConfig: ChannelLandingConfig = {
       { text: 'Hitchcock Properties', italic: true },
       { text: ' cut cost per lead from $86 to $10.46. ' },
       { text: 'Eagan Luxury', italic: true },
-      { text: ' closed $11M+ in volume within three months of launch, starting from zero visibility. ' },
+      { text: ' added $10.47M in Volume in 2026, a 40% increase, and is the #1 Realtor in Dolphin Cay on AI search. ' },
       { text: 'We guarantee you get qualified leads within 30 days.', italic: true },
     ],
     [
@@ -60,7 +60,7 @@ export const caseStudiesLandingConfig: ChannelLandingConfig = {
   marketingCorePillars,
   partnerStats: [
     'Hitchcock Properties got 88% reduction in lead costs in 28 days',
-    'Debi Eagan has sold $20M+ in volume year to date',
+    'Debi Eagan added $10.47M in Volume in 2026, a 40% increase',
     "Legendary Real Estate 3×'d their leads in 30 days",
   ],
   caseStudies: authorityCaseStudies,
@@ -81,6 +81,6 @@ export const caseStudiesLandingConfig: ChannelLandingConfig = {
       'See how Legendary Real Estate, Hitchcock Properties, and Eagan Luxury grew pipeline with DMR, the #1 real estate marketing agency on SEMrush. Get your free marketing audit.',
     openGraphTitle: 'Real Estate Marketing Case Studies | DMR Media',
     openGraphDescription:
-      'Authority-backed results: 3× pipeline, 88% lower CPL, $11M+ volume. The same system DMR runs for top teams.',
+      'Authority-backed results: 3× pipeline, 88% lower CPL, $10.47M added Volume. The same system DMR runs for top teams.',
   },
 }

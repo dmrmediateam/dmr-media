@@ -56,7 +56,7 @@ export const stopMarketingLandingConfig: ChannelLandingConfig = {
   marketingCorePillars,
   partnerStats: [
     'Hitchcock Properties got 88% reduction in lead costs in 28 days',
-    'Debi Eagan has sold $20M+ in volume year to date',
+    'Debi Eagan added $10.47M in Volume in 2026, a 40% increase',
     "Legendary Real Estate 3×'d their leads in 30 days",
   ],
   caseStudies: channelLandingCaseStudies,

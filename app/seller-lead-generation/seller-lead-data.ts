@@ -131,9 +131,9 @@ export const programProof = [
     note: 'Cost per home valuation lead after DMR built the brand, search presence, and Google Ads for a St. Petersburg luxury agent.',
   },
   {
-    label: 'Eagan Luxury · Q1 2026',
-    result: '$11,075,000 closed',
-    note: 'Closed volume in the quarter right after launch, starting from zero organic traffic.',
+    label: 'Eagan Luxury · 2026',
+    result: '$10.47M added',
+    note: 'More Volume in 2026, a 40% increase, after DMR rebuilt their 4 websites into one and ran Google Ads and AI SEO.',
   },
   {
     label: 'Your listings · always',

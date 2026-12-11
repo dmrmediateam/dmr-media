@@ -16,7 +16,7 @@ const INTER = '![font-family:var(--font-inter),ui-sans-serif,system-ui,sans-seri
 
 const STATS = [
   { value: '#1', label: 'Real estate marketing agency on SEMrush & Lister' },
-  { value: '$11m+', label: 'closed in Q1 2026 by Eagan Luxury' },
+  { value: '$10.47M', label: 'more Volume for Eagan Luxury in 2026 (+40%)' },
   { value: '5/5', label: 'stars on Trustpilot & Google' },
 ] as const
 

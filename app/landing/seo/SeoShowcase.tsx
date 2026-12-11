@@ -17,7 +17,7 @@ import {
 const STATS: StatBandItem[] = [
   { value: '3 of 3', label: 'AI assistants name our client first for Dolphin Cay', detail: 'Google AI · ChatGPT · Perplexity' },
   { value: '64', label: 'pages cited in AI answers', detail: 'Lake Geneva luxury team' },
-  { value: '$11m+', label: 'closed in quarter 1 of 2026 from SEO' },
+  { value: '$10.47M', label: 'more Volume in 2026, mostly from AI SEO' },
   { value: '#1 Rated', label: 'Real Estate Marketing Agency on SEMRush & Lister' },
 ]
 
@@ -87,7 +87,7 @@ export default function SeoShowcase() {
             </div>
             <div className="mt-6 grid gap-3 sm:grid-cols-2 sm:gap-4">
               <Tile value="3 of 3" label="AI assistants name Debi Eagan first for Dolphin Cay" />
-              <Tile value="$11m+" label="closed by Eagan Luxury in quarter 1 of 2026" />
+              <Tile value="$10.47M" label="more Volume for Eagan Luxury in 2026 (+40%)" />
             </div>
           </Stage>
         </SeoReveal>

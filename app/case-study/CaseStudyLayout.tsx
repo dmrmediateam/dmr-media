@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import ScreenshotLightbox from '@/components/case-study/ScreenshotLightbox'
 import type { CaseStudyData } from '@/types/case-study'
 
 interface CaseStudyLayoutProps {
@@ -38,7 +39,25 @@ export default function CaseStudyLayout({ data }: CaseStudyLayoutProps) {
       )}
 
       {/* 1. Hero */}
-      <section className="border-b border-[var(--color-ink-200)] py-24 md:py-32">
+      <section className="relative isolate overflow-hidden border-b border-[var(--color-ink-200)] py-24 md:py-32">
+        {data.hero.backgroundImage ? (
+          <>
+            <Image
+              src={data.hero.backgroundImage}
+              alt=""
+              fill
+              priority
+              sizes="100vw"
+              className="-z-20 object-cover object-[65%_30%]"
+              aria-hidden
+            />
+            {/* Fade the photo out behind the text: solid on phones, a left-to-right fade on wider screens. */}
+            <div
+              className="absolute inset-0 -z-10 bg-[color-mix(in_srgb,var(--surface-base)_82%,transparent)] md:bg-transparent md:bg-[linear-gradient(90deg,var(--surface-base)_0%,var(--surface-base)_26%,color-mix(in_srgb,var(--surface-base)_70%,transparent)_42%,transparent_58%)]"
+              aria-hidden
+            />
+          </>
+        ) : null}
         <div className="container-max">
           <div className="max-w-3xl space-y-6">
             <p className="font-serif text-[11px] uppercase tracking-[0.22em] text-[var(--color-ink-400)]">
@@ -207,14 +226,29 @@ export default function CaseStudyLayout({ data }: CaseStudyLayoutProps) {
                   <div className={`mt-10 grid gap-6 ${section.screenshots.length === 1 ? 'grid-cols-1' : 'grid-cols-1 md:grid-cols-2'}`}>
                     {section.screenshots.map((shot, i) => (
                       <figure key={i} className="w-full">
-                        <Image
-                          src={shot.src}
-                          alt={shot.alt}
-                          width={900}
-                          height={560}
-                          className="h-auto w-full rounded-2xl border border-[var(--color-ink-200)] shadow-[0_1px_0_rgba(15,15,15,0.04)]"
-                          loading="lazy"
-                        />
+                        {shot.href ? (
+                          <ScreenshotLightbox src={shot.src} alt={shot.alt} fullSrc={shot.href} />
+                        ) : shot.link ? (
+                          <a href={shot.link} target="_blank" rel="noopener noreferrer" className="group block">
+                            <Image
+                              src={shot.src}
+                              alt={shot.alt}
+                              width={900}
+                              height={560}
+                              className="h-auto w-full rounded-2xl border border-[var(--color-ink-200)] shadow-[0_1px_0_rgba(15,15,15,0.04)] transition-opacity group-hover:opacity-90"
+                              loading="lazy"
+                            />
+                          </a>
+                        ) : (
+                          <Image
+                            src={shot.src}
+                            alt={shot.alt}
+                            width={900}
+                            height={560}
+                            className="h-auto w-full rounded-2xl border border-[var(--color-ink-200)] shadow-[0_1px_0_rgba(15,15,15,0.04)]"
+                            loading="lazy"
+                          />
+                        )}
                         {shot.caption && (
                           <figcaption className="mt-2 text-xs text-[var(--color-ink-300)] font-serif tracking-wide text-center">
                             {shot.caption}

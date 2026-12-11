@@ -49,10 +49,10 @@ const SCROLL_CARDS: SeoCaseStudyTemplate[] = [
     image: '/images/Cities/Stpet.jpg',
     imageAlt: 'Eagan Luxury Real Estate, St. Petersburg, Florida',
     badge: '#1 Realtor in Dolphin Cay, FL',
-    metric: '$11,075,000 Closed Volume, Q1 2026',
+    metric: '$10.47M Added Volume, 2026 (+40%)',
     title: 'Eagan Luxury Real Estate',
     description:
-      'Starting from zero organic traffic, we built the brand, dominated search, and layered in Google Ads. Eagan Luxury closed $11,075,000 in Q1 2026, the quarter immediately after launch. Daily impressions: 0 to 812. Cost per home valuation lead: $36.93.',
+      'We rebuilt 4 static websites into one, then ran Google Ads and AI SEO. Debi is now the #1 Realtor in Dolphin Cay on Google AI, ChatGPT and Perplexity, and Eagan Luxury added $10.47M in Volume in 2026, a 40% increase. Cost per home valuation lead: $36.93.',
     variant: 'compact',
   },
 ]

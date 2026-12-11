@@ -130,7 +130,7 @@ export default function SellerLeadGenerationPageContent() {
                   Book 15-min strategy call
                 </Link>
                 <p className="max-w-md font-serif text-sm leading-relaxed text-[var(--color-ink-400)]">
-                  Documented: $36.93 per home valuation lead for Eagan Luxury, with $11,075,000 closed the quarter after launch.
+                  Documented: $36.93 per home valuation lead for Eagan Luxury, with $10.47M more Volume in 2026, a 40% increase.
                 </p>
               </div>
             </div>
@@ -170,9 +170,9 @@ export default function SellerLeadGenerationPageContent() {
                 className="absolute -right-2 top-24 hidden rounded-2xl border border-[var(--color-ink-200)] bg-white/95 px-4 py-3 font-serif shadow-[0_12px_32px_-12px_rgba(15,15,15,0.25)] backdrop-blur-sm md:block lg:-right-10"
                 aria-hidden
               >
-                <span className="block text-2xl font-light text-[var(--color-off-black)]">$11.1M</span>
+                <span className="block text-2xl font-light text-[var(--color-off-black)]">$10.47M</span>
                 <span className="mt-0.5 block text-[10px] uppercase tracking-[0.18em] text-[var(--color-ink-400)]">
-                  Closed in Q1 2026
+                  Added in 2026 (+40%)
                 </span>
               </p>
             </div>

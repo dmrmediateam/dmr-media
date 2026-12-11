@@ -30,12 +30,12 @@ const caseStudies = [
   {
     id: 'eagan-luxury-real-estate',
     title: 'Eagan Luxury Real Estate',
-    eyebrow: 'Website Consolidation',
-    result: 'Ongoing',
+    eyebrow: 'Website + Google Ads + AI SEO',
+    result: '$10.47M Added Volume (+40%)',
     image: '/images/screencapture-eaganluxury-2026-09-04.png',
     description:
-      'Consolidated multiple fragmented websites into a single, powerful brand presence—launched December 17th with 0 measurable ranking loss and 10% keyword increase. Currently redirecting legacy sites and running retargeting campaigns.',
-    tags: ['Website Build', 'SEO Preservation', '301 Redirects', 'Ongoing'],
+      'Rebuilt 4 static websites into one, launched December 17th, 2025, with community pages for Dolphin Cay, Bacopa Bay and Tierra Verde. Then Google Ads and AI SEO: Debi is the #1 Realtor in Dolphin Cay on AI search, and Eagan Luxury added $10.47M in Volume in 2026, a 40% increase.',
+    tags: ['Website Build', 'Google Ads', 'AI SEO', '301 Redirects'],
   },
   {
     id: 'jade-legendary-real-estate',

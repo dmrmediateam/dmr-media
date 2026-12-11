@@ -167,9 +167,9 @@ export default function ChatgptAdsRealEstatePageContent() {
                 className="absolute -right-2 top-24 hidden rounded-2xl border border-[var(--color-ink-200)] bg-white/95 px-4 py-3 font-serif shadow-[0_12px_32px_-12px_rgba(15,15,15,0.25)] backdrop-blur-sm md:block lg:-right-10"
                 aria-hidden
               >
-                <span className="block text-2xl font-light text-[var(--color-off-black)]">$11M+</span>
+                <span className="block text-2xl font-light text-[var(--color-off-black)]">$10.47M</span>
                 <span className="mt-0.5 block text-[10px] uppercase tracking-[0.18em] text-[var(--color-ink-400)]">
-                  Closed volume · Eagan
+                  Added volume · Eagan
                 </span>
               </p>
             </div>
