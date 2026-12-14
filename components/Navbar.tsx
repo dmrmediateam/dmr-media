@@ -199,6 +199,20 @@ const Navbar = () => {
                   </span>
                 </a>
               </li>
+              <li className="site-nav__item">
+                <a
+                  href="https://dmrmedia.copilot.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="site-nav__link"
+                  onClick={closeMenu}
+                >
+                  <span>Client Sign In</span>
+                  <span className="site-nav__link-chevron" aria-hidden>
+                    ↗
+                  </span>
+                </a>
+              </li>
             </ul>
 
             <div className="site-nav__footer">

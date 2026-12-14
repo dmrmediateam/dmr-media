@@ -85,6 +85,16 @@ const Footer = () => {
                     MLS Integrations
                   </Link>
                 </li>
+                <li>
+                  <a
+                    href="https://dmrmedia.copilot.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:opacity-60 transition-opacity"
+                  >
+                    Client Sign In
+                  </a>
+                </li>
               </ul>
             </div>
 
