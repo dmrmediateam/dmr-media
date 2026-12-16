@@ -474,7 +474,11 @@ export default function GoogleAdsManagementPageContent() {
                 <Link href="/seo-optimization" className="underline underline-offset-2 hover:opacity-70">
                   SEO optimization
                 </Link>
-                , full-funnel{' '}
+                ,{' '}
+                <Link href="/ai-seo-optimization" className="underline underline-offset-2 hover:opacity-70">
+                  AI SEO
+                </Link>{' '}
+                for ChatGPT and AI Overviews, full-funnel{' '}
                 <Link href="/real-estate-lead-generation" className="underline underline-offset-2 hover:opacity-70">
                   lead generation
                 </Link>

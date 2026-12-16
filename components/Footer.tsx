@@ -123,6 +123,11 @@ const Footer = () => {
                     SEO Optimization
                   </Link>
                 </li>
+                <li>
+                  <Link href="/ai-seo-optimization" className="hover:opacity-60 transition-opacity">
+                    AI SEO Optimization
+                  </Link>
+                </li>
               </ul>
             </div>
 

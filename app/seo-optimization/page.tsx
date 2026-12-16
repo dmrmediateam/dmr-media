@@ -5,38 +5,37 @@ import { FAQ_ITEMS } from './seo-data'
 
 const BASE = 'https://www.dmrmedia.org'
 
+const TITLE = 'Real Estate SEO Services: Blogs + Backlinks | DMR Media'
+const DESCRIPTION =
+  'Real estate SEO services built on what Google still ranks: blog posts buyers search for and backlinks that earn trust. See how Eagan Luxury got 263K impressions.'
+
 export const metadata: Metadata = {
-  title: 'Real Estate SEO Company & Services | DMR Media',
-  description:
-    'DMR Media is a real estate SEO company for agents and teams: SEO services, local and AI search, and expert strategy. Documented 19× more organic clicks in 90 days.',
+  title: TITLE,
+  description: DESCRIPTION,
   keywords: [
-    'real estate seo company',
     'real estate seo services',
+    'real estate seo company',
+    'seo for real estate agents',
+    'seo for realtors',
     'real estate seo agency',
-    'real estate seo expert',
-    'SEO optimization for real estate',
-    'real estate SEO',
-    'luxury real estate SEO',
-    'local SEO for real estate',
-    'real estate search engine optimization',
-    'technical SEO real estate',
+    'real estate backlinks',
+    'real estate link building',
+    'real estate content marketing',
   ].join(', '),
   alternates: {
     canonical: `${BASE}/seo-optimization`,
   },
   openGraph: {
-    title: 'Real Estate SEO Company & Services | DMR Media',
-    description:
-      'DMR Media is a real estate SEO company for agents and teams: SEO services, local and AI search, and expert strategy. Documented 19× more organic clicks in 90 days.',
+    title: TITLE,
+    description: DESCRIPTION,
     url: `${BASE}/seo-optimization`,
     siteName: 'DMR Media',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Real Estate SEO Company & Services | DMR Media',
-    description:
-      'DMR Media is a real estate SEO company for agents and teams: SEO services, local and AI search, and expert strategy. Documented 19× more organic clicks in 90 days.',
+    title: TITLE,
+    description: DESCRIPTION,
   },
 }
 
