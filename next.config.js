@@ -142,6 +142,12 @@ const nextConfig = {
         destination: '/google-ads-management',
         permanent: true,
       },
+      // SEO explainer post retired in favor of the service page (it ranked for "seo for real estate").
+      {
+        source: '/blog/what-is-seo-in-real-estate',
+        destination: '/seo-optimization',
+        statusCode: 301,
+      },
       // Google Ads blog posts retired in favor of the service page.
       {
         source: '/blog/real-estate-pay-per-click-advertising',

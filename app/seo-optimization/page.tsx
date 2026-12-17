@@ -5,38 +5,41 @@ import { FAQ_ITEMS } from './seo-data'
 
 const BASE = 'https://www.dmrmedia.org'
 
+const TITLE = 'SEO for Real Estate Agents: Google + AI Search | DMR Media'
+const DESCRIPTION =
+  'SEO for real estate, built for Google and AI search: blog posts, backlinks and citations that get agents ranked and named in AI Overviews and ChatGPT.'
+
 export const metadata: Metadata = {
-  title: 'Real Estate SEO Company & Services | DMR Media',
-  description:
-    'DMR Media is a real estate SEO company for agents and teams: SEO services, local and AI search, and expert strategy. Documented 19× more organic clicks in 90 days.',
+  title: TITLE,
+  description: DESCRIPTION,
   keywords: [
-    'real estate seo company',
+    'seo for real estate',
+    'real estate seo',
     'real estate seo services',
+    'real estate seo company',
+    'seo for real estate agents',
+    'seo for realtors',
     'real estate seo agency',
-    'real estate seo expert',
-    'SEO optimization for real estate',
-    'real estate SEO',
-    'luxury real estate SEO',
-    'local SEO for real estate',
-    'real estate search engine optimization',
-    'technical SEO real estate',
+    'ai seo for real estate',
+    'ai overviews for real estate agents',
+    'real estate backlinks',
+    'real estate link building',
+    'real estate content marketing',
   ].join(', '),
   alternates: {
     canonical: `${BASE}/seo-optimization`,
   },
   openGraph: {
-    title: 'Real Estate SEO Company & Services | DMR Media',
-    description:
-      'DMR Media is a real estate SEO company for agents and teams: SEO services, local and AI search, and expert strategy. Documented 19× more organic clicks in 90 days.',
+    title: TITLE,
+    description: DESCRIPTION,
     url: `${BASE}/seo-optimization`,
     siteName: 'DMR Media',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Real Estate SEO Company & Services | DMR Media',
-    description:
-      'DMR Media is a real estate SEO company for agents and teams: SEO services, local and AI search, and expert strategy. Documented 19× more organic clicks in 90 days.',
+    title: TITLE,
+    description: DESCRIPTION,
   },
 }
 
