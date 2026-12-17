@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_UPDATED = 'November 4, 2026';
+const LAST_UPDATED = 'December 17, 2026';
 
 export default function StripeTermsOfServicePage() {
   return (
@@ -355,6 +355,20 @@ export default function StripeTermsOfServicePage() {
                     and additional SEO pages as strategy requires.
                   </li>
                   <li>
+                    <strong>Option C — SEO:</strong> $2,000.00 USD per month. SEO only, with no Google Ads management
+                    and no Ad Spend percentage. Includes Google Business Profile management with 3&ndash;5 updates per
+                    week, an average of 50 citations per month, three SEO-optimized blog posts per week, a custom SEO
+                    strategy revisited quarterly, a minimum of two verified backlinks per month (including at least
+                    one DR&nbsp;30+ and one DR&nbsp;40+ source), and additional SEO pages as strategy requires.
+                  </li>
+                  <li>
+                    <strong>Option D — SEO Plus:</strong> $3,500.00 USD per month. SEO only, with no Google Ads
+                    management and no Ad Spend percentage. Includes everything in Option C, plus{' '}
+                    <strong>two additional verified backlinks per month from DR&nbsp;30+ sources</strong> (a minimum
+                    of four verified backlinks per month in total) and{' '}
+                    <strong>50 more citations per month</strong> (an average of 100 citations per month in total).
+                  </li>
+                  <li>
                     <strong>Ad Spend</strong> means the total actual spend across campaigns we manage for you
                     (including Google Ads and Local Service Ads). The 10% fee is paid to DMR Media and is invoiced
                     with the following monthly fee based on platform-reported spend. Where your agreement has DMR
@@ -401,9 +415,9 @@ export default function StripeTermsOfServicePage() {
                 <h3 className="text-xl font-serif font-light text-off-black mb-3 mt-6">10. Additional Agreement Terms</h3>
                 <ul className="list-disc pl-6 space-y-2">
                   <li>
-                    <strong>Client responsibilities:</strong> Google Ads administrator access, Google Business Profile
-                    access where applicable, CRM access for lead and conversion tracking, a funded ad budget paid
-                    directly to the platform, and timely feedback and approvals.
+                    <strong>Client responsibilities:</strong> Google Ads administrator access and a funded ad budget
+                    paid directly to the platform (Options A and B), Google Business Profile and website access where
+                    applicable, CRM access for lead and conversion tracking, and timely feedback and approvals.
                   </li>
                   <li>
                     <strong>Intellectual property:</strong> creative work, content, and SEO assets created under the
