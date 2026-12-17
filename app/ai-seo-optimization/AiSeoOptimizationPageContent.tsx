@@ -122,12 +122,12 @@ const config: CoreServicePageConfig = {
     'We run "best agent in [your market]" prompts through ChatGPT, Gemini, Perplexity and Google AI, then show you who gets named and why.',
   hero: {
     id: 'ai-seo-hero-title',
-    title: 'AI SEO Services for Real Estate Agents',
+    title: 'AI SEO for Real Estate Agents: Get Named in AI Overviews and ChatGPT',
     subhead:
-      "Ask Google's AI Overview, ChatGPT or Perplexity who the best realtor in Dolphin Cay is. All three say Debi Eagan. It took us three months. Our AI SEO services get agents cited and named when buyers ask AI who to hire.",
+      "Ask Google's AI Overview, ChatGPT or Perplexity who the best realtor in Dolphin Cay is. All three say Debi Eagan. It took us three months. That's AI SEO for real estate: getting you cited and named when buyers ask AI who to hire.",
     image: {
       src: '/images/seo/eagan-google-ai-overview-dolphin-cay.webp',
-      alt: 'Google AI Overview naming Debi Eagan of Eagan Luxury as the best realtor in Dolphin Cay, an AI SEO result by DMR Media',
+      alt: 'Google AI Overview naming Debi Eagan of Eagan Luxury as the best realtor in Dolphin Cay, an AI SEO for real estate result by DMR Media',
       width: 2000,
       height: 1210,
       caption: 'Eagan Luxury in Google AI Overview, AI SEO by DMR Media',
@@ -165,7 +165,7 @@ const config: CoreServicePageConfig = {
     rows: dmrVsAlternatives,
   },
   framework: {
-    heading: 'Three things decide whether AI names you',
+    heading: 'Three things decide whether AI names a real estate agent',
     intro: 'What AI tools look at before they name an agent.',
     pillars: frameworkPillars,
   },
@@ -180,14 +180,14 @@ const config: CoreServicePageConfig = {
       </p>
     ),
   },
-  process: { heading: 'How our AI SEO works', phases: processPhases },
+  process: { heading: 'How our AI SEO for real estate works', phases: processPhases },
   related: {
     heading: 'AI SEO works best with a site that already ranks',
     body: (
       <>
         AI tools often pull from pages that already rank on Google. Pair this with our{' '}
         <Link href="/seo-optimization" className={inlineLink}>
-          real estate SEO services
+          SEO for real estate
         </Link>{' '}
         for blogs and backlinks,{' '}
         <Link href="/google-ads-management" className={inlineLink}>
@@ -201,7 +201,7 @@ const config: CoreServicePageConfig = {
       </>
     ),
   },
-  faq: { heading: 'AI SEO questions, answered', items: FAQ_ITEMS },
+  faq: { heading: 'AI SEO for real estate: your questions, answered', items: FAQ_ITEMS },
   finalCta: {
     heading: 'Find out if AI is sending buyers to you or to the agent down the street.',
     body:

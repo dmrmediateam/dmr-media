@@ -1,7 +1,9 @@
 /** Shared copy & structured data for `/seo-optimization` (server + client).
  *
- * Focus: Google's regular results (blue links), won with blog posts and backlinks.
- * AI search (AI Overviews, ChatGPT, Gemini, Perplexity) lives on `/ai-seo-optimization`.
+ * Focus: SEO for real estate across Google's regular results and AI search: blog posts,
+ * backlinks and citations. The deeper AI playbook lives on `/ai-seo-optimization`.
+ * AI figures (Dolphin Cay, 80 of 90 answers) match `app/ai-seo-optimization/ai-seo-data.ts`.
+ * `/blog/what-is-seo-in-real-estate` 301s here (next.config.js).
  *
  * Eagan Luxury figures: Google Search Console, sc-domain:eaganluxury.com,
  * Dec 1, 2025 to Dec 14, 2026 (pulled Dec 16, 2026). Monthly comparison:
@@ -11,9 +13,19 @@
 
 export const FAQ_ITEMS = [
   {
+    question: 'What is SEO for real estate?',
+    answer:
+      'SEO for real estate is the work of getting an agent\'s website to show up in Google when buyers and sellers search, for things like "homes for sale in [neighborhood]," "best realtor in [city]" or "is a CDD fee worth it." It comes down to two things: blog posts and pages that answer those searches, and backlinks from other sites that tell Google to trust yours. The same work, plus citations, is what gets an agent named in Google\'s AI Overviews and ChatGPT.',
+  },
+  {
     question: 'What do real estate SEO services include?',
     answer:
       'Keyword research, blog posts written for your market, internal links to your listing and community pages, backlink outreach, directory citations, technical fixes and monthly Search Console reporting. The goal is calls and inquiries from people who found you on Google.',
+  },
+  {
+    question: 'Does SEO for real estate help me show up in AI Overviews and ChatGPT?',
+    answer:
+      'Yes. AI tools often pull from pages that already rank on Google, and they lean on Google Business Profiles, directories and "best agent" lists to decide who to name. We build all three. Debi Eagan is named the best realtor in Dolphin Cay by Google\'s AI Overview, ChatGPT and Perplexity.',
   },
   {
     question: 'Do backlinks still matter for real estate SEO?',
@@ -43,7 +55,7 @@ export const FAQ_ITEMS = [
   {
     question: 'What\'s the difference between SEO and AI SEO?',
     answer:
-      'SEO gets your site into Google\'s regular results. AI SEO gets you named inside AI answers from Google\'s AI Overviews, ChatGPT, Gemini and Perplexity. They share a foundation, but AI SEO leans harder on citations and third-party mentions. See our AI SEO services.',
+      'SEO gets your site into Google\'s regular results. AI SEO gets you named inside AI answers from Google\'s AI Overviews, ChatGPT, Gemini and Perplexity. They share a foundation, but AI SEO leans harder on citations and third-party mentions. See our AI SEO for real estate page.',
   },
   {
     question: 'Do you guarantee #1 rankings?',
@@ -120,10 +132,10 @@ export const stakesThree = [
       'Google still treats links from other sites as votes. Zillow and Realtor.com have millions of them. Most agent sites have a link from their brokerage roster and a Facebook page.',
   },
   {
-    title: 'Cadence',
-    subtitle: 'Three posts in January, nothing by March.',
+    title: 'AI answers',
+    subtitle: "AI names a few agents. You're not one of them.",
     body:
-      'New posts give Google new pages to rank. A blog that goes quiet stops adding them, and competitors who keep publishing move past you.',
+      "Google's AI Overview and ChatGPT name a handful of agents and move on. They pull from Google Business Profiles, directories and \"best agent\" lists. In our own research, Google Business Profiles were cited in 80 of 90 AI answers about top agents.",
   },
 ] as const
 
@@ -134,12 +146,8 @@ export const seoDeliverables = [
     body: 'We pull the questions buyers and sellers type about your communities, condos, HOAs and price points, then rank them by volume and how hard they are to win.',
   },
   {
-    title: 'Community and lifestyle blog posts',
-    body: 'Neighborhood guides, "best of" lists, golf and waterfront roundups: the posts that brought Eagan Luxury most of its search traffic.',
-  },
-  {
-    title: 'Buyer and seller explainers',
-    body: 'CDD fees, HOA rules, condo ratings, closing costs in your state. Plain answers to the questions that come right before a call.',
+    title: 'Blog posts buyers search for',
+    body: 'Neighborhood guides, "best of" lists and plain explainers on CDD fees, HOA rules and condo ratings. These brought Eagan Luxury most of its search traffic, and they give AI a clear answer to quote.',
   },
   {
     title: 'Internal links that point to money pages',
@@ -150,8 +158,8 @@ export const seoDeliverables = [
     body: "Guest posts on real estate and local sites we've checked for authority, local press, and pitching your market data to publications.",
   },
   {
-    title: 'Directory profiles and citations',
-    body: "Consistent name, address and phone across the directories and agent sites Google uses to confirm you're real.",
+    title: 'Citations Google and AI trust',
+    body: 'Consistent name, address and phone across the directories, agent sites and "best agent" lists that Google and AI tools use to confirm who you are.',
   },
   {
     title: 'Technical cleanup',
@@ -160,6 +168,10 @@ export const seoDeliverables = [
   {
     title: 'Refreshing posts that slip',
     body: 'We watch Search Console for posts losing impressions month over month and update them before the traffic is gone.',
+  },
+  {
+    title: 'Monthly AI answer checks',
+    body: "We run your market's prompts through Google's AI Overview, ChatGPT, Gemini and Perplexity each month and record who gets named and which sources they cite.",
   },
 ] as const
 
@@ -175,7 +187,8 @@ export const eaganBlogPosts = [
 export const eaganBlogResults = [
   'Blog posts made up 78% of the site\'s impressions and 66% of its clicks.',
   'Monthly impressions went from 2,518 to 48,943.',
-  'With Google Ads and AI SEO alongside it, Eagan Luxury added $10.47M in Volume in 2026, a 40% increase.',
+  "Google's AI Overview, ChatGPT and Perplexity all name Debi Eagan the best realtor in Dolphin Cay.",
+  'With Google Ads alongside it, Eagan Luxury added $10.47M in Volume in 2026, a 40% increase.',
 ] as const
 
 export const dmrVsAlternatives = [
@@ -183,6 +196,7 @@ export const dmrVsAlternatives = [
   { label: 'Links', dmr: "Outreach to real estate and local sites we've vetted", other: 'Link packages from sites nobody visits' },
   { label: 'Cadence', dmr: 'New posts and links every month', other: 'Busy for a month, quiet for a quarter' },
   { label: 'Reporting', dmr: 'Your Search Console data, post by post', other: 'Ranking reports for keywords nobody searches' },
+  { label: 'AI search', dmr: 'Checked monthly on Google AI, ChatGPT, Gemini and Perplexity', other: 'Not measured' },
   { label: 'Fit', dmr: 'SEO, AI SEO, Ads and website under one team', other: 'The SEO vendor blames the web developer' },
 ] as const
 
@@ -190,7 +204,8 @@ export const processPhases = [
   { title: 'Research', description: 'Pull the keywords, competitor posts and Search Console gaps for your market.' },
   { title: 'Write', description: 'Publish posts you approve, each linked to a community or listing page.' },
   { title: 'Link', description: 'Earn backlinks to the posts and pages that matter most.' },
-  { title: 'Refresh', description: 'Track every post and update the ones that start to slip.' },
+  { title: 'Cite', description: 'Build the directory profiles and "best agent" list mentions AI tools quote.' },
+  { title: 'Refresh', description: 'Track every post and AI answer, and update what starts to slip.' },
 ] as const
 
 export const frameworkPillars = [
@@ -207,22 +222,22 @@ export const frameworkPillars = [
     imageAlt: 'Semrush ranking and visibility report',
   },
   {
-    title: 'A site Google can read',
-    body: 'Fast pages, clean indexing and schema, so new posts get crawled and ranked quickly.',
-    image: '/images/MarquisFarwellGoogleSearchConsole.png',
-    imageAlt: 'Organic growth in Google Search Console for Marquis Farwell',
+    title: 'Citations AI can verify',
+    body: 'The same name and details on every directory and "best agent" list, so Google\'s AI Overview and ChatGPT are confident naming you.',
+    image: '/images/seo/eagan-google-ai-overview-dolphin-cay.webp',
+    imageAlt: 'Google AI Overview naming Debi Eagan of Eagan Luxury as the best realtor in Dolphin Cay',
   },
 ] as const
 
 export const serviceStats = [
   { value: '263,198', label: 'Blog impressions', description: 'Dec 2025 to Dec 2026, Search Console' },
   { value: '19×', label: 'Monthly impressions', description: '2,518 to 48,943' },
-  { value: '78%', label: 'Share of impressions from blog posts', description: 'The blog carries the site' },
+  { value: '#1', label: 'Realtor in Dolphin Cay', description: 'Google AI, ChatGPT and Perplexity' },
 ] as const
 
 /** dmrmedia.org's own blog, Search Console, Jun 16 to Dec 14, 2026. */
 export const dmrBlogProof = [
-  { term: 'What is SEO in real estate?', result: '15,969 impressions', note: 'Average position 9.' },
   { term: 'Best real estate SEO agencies', result: '12,267 impressions', note: 'Same blog-and-backlink system we run for clients.' },
   { term: 'Local SEO for real estate agents', result: '12,107 impressions', note: 'Same blog-and-backlink system we run for clients.' },
+  { term: 'Question-style searches', result: 'Positions 1 to 7', note: 'For searches like "who does SEO for luxury real estate agents?" (Search Console, Sep to Dec 2026).' },
 ] as const

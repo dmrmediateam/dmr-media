@@ -5,19 +5,23 @@ import { FAQ_ITEMS } from './seo-data'
 
 const BASE = 'https://www.dmrmedia.org'
 
-const TITLE = 'Real Estate SEO Services: Blogs + Backlinks | DMR Media'
+const TITLE = 'SEO for Real Estate Agents: Google + AI Search | DMR Media'
 const DESCRIPTION =
-  'Real estate SEO services built on what Google still ranks: blog posts buyers search for and backlinks that earn trust. See how Eagan Luxury got 263K impressions.'
+  'SEO for real estate, built for Google and AI search: blog posts, backlinks and citations that get agents ranked and named in AI Overviews and ChatGPT.'
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   keywords: [
+    'seo for real estate',
+    'real estate seo',
     'real estate seo services',
     'real estate seo company',
     'seo for real estate agents',
     'seo for realtors',
     'real estate seo agency',
+    'ai seo for real estate',
+    'ai overviews for real estate agents',
     'real estate backlinks',
     'real estate link building',
     'real estate content marketing',

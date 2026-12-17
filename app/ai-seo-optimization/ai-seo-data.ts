@@ -12,9 +12,9 @@
 
 export const FAQ_ITEMS = [
   {
-    question: 'What is AI SEO?',
+    question: 'What is AI SEO for real estate?',
     answer:
-      'AI SEO is the work of getting your name and website into answers from AI tools like Google\'s AI Overviews, AI Mode, ChatGPT, Gemini and Perplexity. For agents that means being named when someone asks "who\'s the best realtor in [area]?"',
+      'AI SEO for real estate is the work of getting your name and website into answers from AI tools like Google\'s AI Overviews, AI Mode, ChatGPT, Gemini and Perplexity. For agents that means being named when someone asks "who\'s the best realtor in [area]?"',
   },
   {
     question: 'How is AI SEO different from regular SEO?',
@@ -49,7 +49,7 @@ export const FAQ_ITEMS = [
   {
     question: 'Do I still need regular SEO?',
     answer:
-      'Yes. AI tools often pull from pages that already rank on Google. Most agents get the best results running both. See our real estate SEO services.',
+      'Yes. AI tools often pull from pages that already rank on Google. Most agents get the best results running both. See our SEO for real estate page.',
   },
 ] as const
 

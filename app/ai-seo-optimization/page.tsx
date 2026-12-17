@@ -4,17 +4,18 @@ import AiSeoOptimizationPageContent from './AiSeoOptimizationPageContent'
 import { FAQ_ITEMS } from './ai-seo-data'
 
 const BASE = 'https://www.dmrmedia.org'
-const TITLE = 'AI SEO Services for Real Estate Agents | DMR Media'
+const TITLE = 'AI SEO for Real Estate: AI Overviews + Citations | DMR Media'
 const DESCRIPTION =
-  "Get named when buyers ask ChatGPT, Gemini or Google's AI Overviews for the best agent. AI SEO services for real estate, proven with Eagan Luxury in 3 months."
+  "AI SEO for real estate agents: get named when buyers ask ChatGPT, Gemini or Google's AI Overviews for the best agent. Proven with Eagan Luxury in 3 months."
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   keywords: [
+    'ai seo for real estate',
+    'ai seo for real estate agents',
     'ai seo services',
     'ai seo agency',
-    'ai seo for real estate',
     'ai overview optimization',
     'how to rank in ai overviews',
     'how to rank in chatgpt',

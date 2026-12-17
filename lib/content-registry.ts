@@ -138,13 +138,15 @@ export const contentRegistry: ContentEntry[] = [
   // ─── Service Pages ──────────────────────────────────────────────────────────
   {
     slug: '/seo-optimization',
-    title: 'Real Estate SEO Services: Blogs + Backlinks | DMR Media',
+    title: 'SEO for Real Estate Agents: Google + AI Search | DMR Media',
     description:
-      'Real estate SEO services built on what Google still ranks: blog posts buyers search for and backlinks that earn trust. See how Eagan Luxury got 263K impressions.',
+      'SEO for real estate, built for Google and AI search: blog posts, backlinks and citations that get agents ranked and named in AI Overviews and ChatGPT.',
     publishDate: '2024-06-15',
     modifiedDate: '2026-12-16',
     category: 'SEO',
     tags: [
+      'seo for real estate',
+      'real estate seo',
       'real estate seo services',
       'real estate seo company',
       'seo for real estate agents',
@@ -159,16 +161,17 @@ export const contentRegistry: ContentEntry[] = [
   },
   {
     slug: '/ai-seo-optimization',
-    title: 'AI SEO Services for Real Estate Agents | DMR Media',
+    title: 'AI SEO for Real Estate: AI Overviews + Citations | DMR Media',
     description:
-      "Get named when buyers ask ChatGPT, Gemini or Google's AI Overviews for the best agent. AI SEO services for real estate, proven with Eagan Luxury in 3 months.",
+      "AI SEO for real estate agents: get named when buyers ask ChatGPT, Gemini or Google's AI Overviews for the best agent. Proven with Eagan Luxury in 3 months.",
     publishDate: '2026-12-16',
     modifiedDate: '2026-12-16',
     category: 'SEO',
     tags: [
+      'ai seo for real estate',
+      'ai seo for real estate agents',
       'ai seo services',
       'ai seo agency',
-      'ai seo for real estate',
       'ai overview optimization',
       'how to rank in ai overviews',
       'how to rank in chatgpt',
