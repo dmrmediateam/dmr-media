@@ -369,6 +369,11 @@ export default function StripeTermsOfServicePage() {
                     <strong>50 more citations per month</strong> (an average of 100 citations per month in total).
                   </li>
                   <li>
+                    <strong>SEO and AI SEO are the same service.</strong> Where an invoice, checkout page, or proposal
+                    says &ldquo;SEO&rdquo; or &ldquo;AI SEO,&rdquo; both mean the SEO services described in Options B,
+                    C, and D.
+                  </li>
+                  <li>
                     <strong>Ad Spend</strong> means the total actual spend across campaigns we manage for you
                     (including Google Ads and Local Service Ads). The 10% fee is paid to DMR Media and is invoiced
                     with the following monthly fee based on platform-reported spend. Where your agreement has DMR
