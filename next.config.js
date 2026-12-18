@@ -106,6 +106,13 @@ const nextConfig = {
         destination: '/mls-integrations/doorify-mls-dmls',
         permanent: true,
       },
+      // MLS removal rollout, wave 1 (2026-12-18): every state page folds into the hub. Pattern rule, so it
+      // also covers state URLs that were never in the sitemap. Per-MLS pages (/mls-integrations/<slug>) stay live.
+      {
+        source: '/mls-integrations/state/:slug*',
+        destination: '/mls-integrations',
+        statusCode: 301,
+      },
       {
         source: '/dmr-media-specialists-landing.html',
         destination: '/cake',

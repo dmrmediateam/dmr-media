@@ -9,7 +9,15 @@ const BASE = 'https://www.dmrmedia.org'
 
 export const dynamicParams = false
 
+/**
+ * State pages are retired (MLS removal rollout, wave 1, 2026-12-18): next.config.js 301s
+ * /mls-integrations/state/* to /mls-integrations, so no state page is built. The template stays so a
+ * revert brings them back: set this to true and remove the redirect.
+ */
+const STATE_PAGES_ENABLED: boolean = false
+
 export function generateStaticParams() {
+  if (!STATE_PAGES_ENABLED) return []
   return listStatesWithCoverage().map((s) => ({ state: s.slug }))
 }
 
