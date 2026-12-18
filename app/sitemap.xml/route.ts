@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { getAllBlogPosts } from '@/data/blogPosts';
 import { getAllAuthorSlugs } from '@/data/authors';
-import { listIndexableMls, listStatesWithCoverage } from '@/data/mlsRegistry';
+import { listIndexableMls } from '@/data/mlsRegistry';
 import { contentRegistry } from '@/lib/content-registry';
 
 /**
@@ -56,15 +56,8 @@ export async function GET() {
 
   const urls: UrlEntry[] = [...staticUrls];
 
-  // MLS state hubs and detail pages — single source of truth: data/mlsRegistry.ts (see docs/mls-directory.md)
-  for (const state of listStatesWithCoverage()) {
-    urls.push({
-      loc: `${baseUrl}/mls-integrations/state/${state.slug}`,
-      priority: 0.6,
-      changefreq: 'monthly',
-      lastmod: today,
-    });
-  }
+  // MLS detail pages — single source of truth: data/mlsRegistry.ts (see docs/mls-directory.md).
+  // State pages are retired and 301 to the hub (next.config.js), so they are not listed.
   for (const mls of listIndexableMls()) {
     urls.push({
       loc: `${baseUrl}/mls-integrations/${mls.slug}`,

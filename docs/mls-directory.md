@@ -16,8 +16,11 @@ wraps it with state metadata and helpers (`getMlsBySlug`, `listMls`, `listMlsByS
 
 Pages are fully templated:
 
-- `/mls-integrations`: hub with search, state grid, FAQ.
-- `/mls-integrations/state/[state]`: one hub per state or territory, linking every MLS in it.
+- `/mls-integrations`: hub listing the MLSs we support (the IDX website pitch lives on `/services/agent-websites`; keep its keywords off the hub). MLS coverage is a searchable
+  directory (`components/mls/MlsCoverageList.tsx`): states filter in place, and each card links to its per-MLS page.
+- `/mls-integrations/state/[state]`: retired 2026-12-18 (removal rollout, wave 1). `next.config.js` 301s
+  `/mls-integrations/state/*` to the hub and the template builds no pages (`STATE_PAGES_ENABLED = false`).
+  The template and data stay in the repo so a revert restores them.
 - `/mls-integrations/[slug]`: one page per MLS, built from `lib/mls-page-content.ts`.
 
 ## How to Add or Refresh MLS Entries

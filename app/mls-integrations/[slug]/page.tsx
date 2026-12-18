@@ -6,7 +6,6 @@ import {
   getRelatedMls,
   getState,
   listMls,
-  listMlsByState,
   stateNames,
   type MlsEntry,
 } from '@/data/mlsRegistry'
@@ -79,7 +78,6 @@ export default async function MlsDetailPage({ params }: { params: Promise<{ slug
   const primaryState = states[0]
   const where = formatList(states.map((s) => s.name))
   const related = getRelatedMls(entry, 10)
-  const stateTotal = listMlsByState(primaryState.code).length
   const faqs = mlsFaqs(entry, where)
   const url = `${BASE}/mls-integrations/${entry.slug}`
 
@@ -89,13 +87,7 @@ export default async function MlsDetailPage({ params }: { params: Promise<{ slug
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'MLS Integrations', item: `${BASE}/mls-integrations` },
-        {
-          '@type': 'ListItem',
-          position: 2,
-          name: `${primaryState.name} MLS`,
-          item: `${BASE}/mls-integrations/state/${primaryState.slug}`,
-        },
-        { '@type': 'ListItem', position: 3, name: entry.name, item: url },
+        { '@type': 'ListItem', position: 2, name: entry.name, item: url },
       ],
     },
     {
@@ -133,11 +125,7 @@ export default async function MlsDetailPage({ params }: { params: Promise<{ slug
                 </Link>
               </li>
               <li aria-hidden>/</li>
-              <li>
-                <Link href={`/mls-integrations/state/${primaryState.slug}`} className="hover:text-[var(--color-off-black)]">
-                  {primaryState.name}
-                </Link>
-              </li>
+              <li>{primaryState.name}</li>
               <li aria-hidden>/</li>
               <li className="text-[var(--color-off-black)]">{entry.acronym}</li>
             </ol>
@@ -248,10 +236,10 @@ export default async function MlsDetailPage({ params }: { params: Promise<{ slug
                 <Rule />
               </div>
               <Link
-                href={`/mls-integrations/state/${primaryState.slug}`}
+                href="/mls-integrations#coverage"
                 className="font-serif text-[11px] uppercase tracking-[0.18em] text-[var(--color-off-black)] underline underline-offset-4 hover:opacity-60"
               >
-                All {stateTotal} {primaryState.name} MLSs →
+                All MLS coverage →
               </Link>
             </div>
             <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3" role="list">

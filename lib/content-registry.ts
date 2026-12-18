@@ -474,13 +474,13 @@ export const contentRegistry: ContentEntry[] = [
 
   {
     slug: '/mls-integrations',
-    title: 'MLS IDX Integration for Real Estate Websites | DMR Media',
+    title: 'MLS Integrations: Every MLS We Support | DMR Media',
     description:
-      'IDX websites for realtors in every state. DMR connects 600+ MLSs through IDX Broker on custom real estate websites with a 14-day qualified-lead guarantee.',
+      'The MLSs DMR Media connects through IDX Broker, listed by state. Search for your MLS and see how feed approval and broker sign-off work.',
     publishDate: '2026-04-01',
-    modifiedDate: '2026-10-06',
+    modifiedDate: '2026-12-18',
     category: 'MLS',
-    tags: ['MLS IDX integration', 'IDX website for realtors', 'IDX Broker', 'real estate website with IDX', 'real estate MLS'],
+    tags: ['MLS integrations', 'MLS IDX integration', 'IDX Broker MLS coverage', 'supported MLS list'],
     priority: 0.65,
     changeFrequency: 'monthly',
   },
