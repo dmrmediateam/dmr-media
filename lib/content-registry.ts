@@ -463,7 +463,7 @@ export const contentRegistry: ContentEntry[] = [
     slug: '/real-estate-agent-website-samples',
     title: 'Real Estate Agent Website Examples & Templates | DMR Media',
     description:
-      'Real estate agent website examples from award-nominated designs. Alexa Devaney, Eagan Luxury, Carole Tierney, The Florio Team and more: custom sites built for top agents, teams, and brokers.',
+      'Real estate agent website examples from award-winning designs. Legendary Real Estate, Eagan Luxury, Carole Tierney, Valoria Homes—custom sites built for top agents, teams, and brokers.',
     publishDate: '2026-03-01',
     modifiedDate: '2026-12-22',
     category: 'Portfolio',
