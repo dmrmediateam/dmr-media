@@ -78,6 +78,37 @@ const WEBSITE_SAMPLES: WebsiteSample[] = [
     awardBadges: [DESIGNRUSH_NOMINEE_BADGE],
   },
   {
+    id: 'the-florio-team',
+    subheading: 'Central Florida · RE/MAX Town & Country Realty',
+    name: 'The Florio Team | RE/MAX Town & Country Realty',
+    description:
+      'Dominick Florio leads a 17-agent team at RE/MAX Town & Country Realty, serving buyers, sellers, and investors across Orange, Seminole, Lake, Volusia, and Osceola Counties. With 600+ closed deals and 204 transactions in 2025, the team runs a site built for volume: home search in the hero, a home value tool, featured communities, and seven languages. The site was nominated for a DesignRush Design Award.',
+    url: 'https://www.theflorioteam.com/',
+    image: '/images/ClientWebsiteImages/screencapture-theflorioteam-2026-12-22.jpg',
+    imageRight: true,
+    awardBadges: [DESIGNRUSH_NOMINEE_BADGE],
+  },
+  {
+    id: 'melissa-tindall',
+    subheading: 'Sun Valley & Ketchum, Idaho · Berkshire Hathaway HomeServices',
+    name: 'Melissa Tindall | Berkshire Hathaway HomeServices Sun Valley Properties',
+    description:
+      'Melissa Tindall is a Sun Valley real estate advisor with more than a decade in residential real estate and over $700 million in career sales. She lives in Sun Valley and is raising her family there. Her site opens on an interactive map of the Wood River Valley, from Ketchum and Sun Valley to Hailey, Bellevue, and Stanley, with live home search and dedicated pages for buyers, sellers, and referring agents.',
+    url: 'https://www.melissainsunvalley.com/',
+    image: '/images/ClientWebsiteImages/screencapture-melissainsunvalley-2026-12-22.jpg',
+    imageRight: false,
+  },
+  {
+    id: 'mike-meucci',
+    subheading: 'Wood River Valley, Idaho · Engel & Völkers Sun Valley',
+    name: 'Mike Meucci | Engel & Völkers Sun Valley',
+    description:
+      'Mike Meucci sells homes across Sun Valley, Ketchum, Hailey, Bellevue, and Stanley with Engel & Völkers Sun Valley. His site sounds the way he works: straight answers, local knowledge, and a call back the same day. The hero moves through the valley season by season, followed by featured listings, live MLS search, and a guide to each town.',
+    url: 'https://www.sunvalleyskihouse.com/',
+    image: '/images/ClientWebsiteImages/screencapture-sunvalleyskihouse-2026-12-22.jpg',
+    imageRight: true,
+  },
+  {
     id: 'valoria-homes',
     subheading: 'New Age Home Builder & Realtors',
     name: 'Valoria Homes',
@@ -89,7 +120,7 @@ const WEBSITE_SAMPLES: WebsiteSample[] = [
   },
 ];
 
-const PROPERTY_WEBSITES = [
+const PROPERTY_WEBSITES: WebsiteSample[] = [
   {
     id: 'ocean-breeze',
     subheading: 'Luxury Waterfront Villa · Turks & Caicos',
@@ -117,6 +148,91 @@ const PORTFOLIO_JSON_LD = buildRealEstatePortfolioSamplesGraph(
   WEBSITE_SAMPLES,
   PROPERTY_WEBSITES,
 );
+
+function hostOf(url: string) {
+  return new URL(url).hostname.replace(/^www\./, '');
+}
+
+/** One portfolio entry: screenshot in a browser-window frame, copy underneath. */
+function SampleCard({
+  sample,
+  index,
+  total,
+  altSuffix,
+}: {
+  sample: WebsiteSample
+  index: number
+  total: number
+  altSuffix: string
+}) {
+  const number = String(index + 1).padStart(2, '0');
+  const count = String(total).padStart(2, '0');
+  return (
+    <article className="group relative flex flex-col">
+      <div className="relative">
+        <a
+          href={sample.url}
+          target="_blank"
+          rel="nofollow noopener noreferrer"
+          className="block overflow-hidden rounded-xl border border-[var(--color-ink-200)] bg-white shadow-[0_1px_2px_rgba(15,15,15,0.04),0_18px_40px_-24px_rgba(15,15,15,0.28)] transition-[transform,box-shadow] duration-500 ease-out group-hover:-translate-y-1 group-hover:shadow-[0_1px_2px_rgba(15,15,15,0.05),0_28px_56px_-24px_rgba(15,15,15,0.36)]"
+        >
+          <div className="flex items-center gap-3 border-b border-[var(--color-ink-200)] bg-[var(--color-ink-100)] px-4 py-2.5">
+            <span className="flex gap-1.5" aria-hidden>
+              <span className="h-2.5 w-2.5 rounded-full bg-[var(--color-ink-200)]" />
+              <span className="h-2.5 w-2.5 rounded-full bg-[var(--color-ink-200)]" />
+              <span className="h-2.5 w-2.5 rounded-full bg-[var(--color-ink-200)]" />
+            </span>
+            <span className="min-w-0 flex-1 truncate rounded-md bg-white px-3 py-1 text-center text-[11px] tracking-wide text-[var(--color-ink-400)]">
+              {hostOf(sample.url)}
+            </span>
+          </div>
+          <div className="relative aspect-[3/2] bg-[var(--color-ink-200)]">
+            <Image
+              src={sample.image}
+              alt={`${sample.name} — ${altSuffix}`}
+              fill
+              className="object-cover object-top"
+              sizes="(max-width: 1024px) 100vw, 50vw"
+            />
+          </div>
+        </a>
+        {sample.awardBadges?.length ? (
+          <AwardBadgeRow
+            badges={sample.awardBadges}
+            className="pointer-events-none absolute -right-2 -top-6 z-20 sm:-right-4 sm:-top-8"
+            imgClassName="h-20 drop-shadow-[0_10px_24px_rgba(15,15,15,0.28)] sm:h-24 lg:h-28"
+          />
+        ) : null}
+      </div>
+
+      <div className="mt-7 flex flex-1 flex-col border-t border-[var(--color-off-black)] pt-5">
+        <div className="flex items-baseline justify-between gap-6">
+          <p className="text-[11px] uppercase tracking-[0.22em] text-[var(--color-ink-400)] font-serif">
+            {sample.subheading}
+          </p>
+          <p className="shrink-0 text-[11px] tracking-[0.18em] text-[var(--color-ink-400)] font-serif tabular-nums" aria-hidden>
+            {number} / {count}
+          </p>
+        </div>
+        <h3 className="mt-3 text-2xl sm:text-[1.75rem] font-serif font-light text-[var(--color-off-black)] tracking-tight leading-[1.2]">
+          {sample.name}
+        </h3>
+        <p className="mt-4 text-[15px] text-[var(--color-ink-300)] font-serif leading-[1.7]">
+          {sample.description}
+        </p>
+        <a
+          href={sample.url}
+          target="_blank"
+          rel="nofollow noopener noreferrer"
+          className="mt-6 inline-flex w-fit items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-[var(--color-off-black)] font-serif transition-opacity hover:opacity-60"
+        >
+          Visit site
+          <span aria-hidden className="transition-transform duration-300 group-hover:translate-x-1">→</span>
+        </a>
+      </div>
+    </article>
+  );
+}
 
 export default function RealEstateAgentWebsiteSamplesPage() {
   return (
@@ -169,126 +285,50 @@ export default function RealEstateAgentWebsiteSamplesPage() {
 
         <ClientLogosSlider />
 
-        {/* Website portfolio - Sotheby's luxury aesthetic */}
+        {/* Agent & team websites: two-column gallery of browser-framed screenshots */}
         <section className="py-16 md:py-24 bg-white">
           <div className="container-max">
-            <p className="text-[11px] uppercase tracking-[0.25em] text-[var(--color-ink-400)] font-serif mb-2 px-6 sm:px-10 md:px-0">Agent & Team Websites</p>
-            <h2 className="text-2xl sm:text-3xl font-serif font-light text-[var(--color-off-black)] tracking-tight mb-16 px-6 sm:px-10 md:px-0">Custom websites for agents, teams & brokers.</h2>
-          </div>
-          <div className="container-max space-y-0">
-          {WEBSITE_SAMPLES.map((sample) => (
-            <article
-              key={sample.id}
-              className="grid grid-cols-1 lg:grid-cols-2 gap-0 items-stretch overflow-visible mb-24 md:mb-32 last:mb-0"
-            >
-              <div
-                className={`flex flex-col justify-center px-6 sm:px-10 md:px-16 lg:px-20 xl:px-28 py-16 lg:py-24 order-2 ${
-                  sample.imageRight ? 'lg:order-1' : 'lg:order-2'
-                }`}
-              >
-                <p className="text-[11px] uppercase tracking-[0.25em] text-[var(--color-ink-400)] font-serif mb-4">
-                  {sample.subheading}
-                </p>
-                <h3 className="text-2xl sm:text-3xl md:text-4xl font-serif font-light text-[var(--color-off-black)] mb-6 tracking-tight leading-[1.15]">
-                  {sample.name}
-                </h3>
-                <p className="text-[15px] sm:text-base text-[var(--color-ink-300)] font-serif leading-[1.7] max-w-xl">
-                  {sample.description}
-                </p>
-                <a
-                  href={sample.url}
-                  target="_blank"
-                  rel="nofollow noopener noreferrer"
-                  className="mt-8 text-[11px] uppercase tracking-[0.25em] text-[var(--color-off-black)] font-serif hover:opacity-60 transition-opacity border-b border-[var(--color-off-black)] pb-1 w-fit"
-                >
-                  Visit site
-                </a>
+            <div className="mb-14 flex flex-col gap-4 md:mb-20 md:flex-row md:items-end md:justify-between">
+              <div>
+                <p className="text-[11px] uppercase tracking-[0.25em] text-[var(--color-ink-400)] font-serif mb-2">Agent & Team Websites</p>
+                <h2 className="text-2xl sm:text-3xl font-serif font-light text-[var(--color-off-black)] tracking-tight">Custom websites for agents, teams & brokers.</h2>
               </div>
-              <div
-                className={`relative order-1 m-6 sm:m-10 lg:m-12 ${
-                  sample.imageRight ? 'lg:order-2' : 'lg:order-1'
-                }`}
-              >
-                <a
-                  href={sample.url}
-                  target="_blank"
-                  rel="nofollow noopener noreferrer"
-                  className="relative block min-h-[320px] sm:min-h-[400px] lg:min-h-[480px] overflow-hidden rounded-2xl bg-[var(--color-ink-200)]"
-                >
-                  <Image
-                    src={sample.image}
-                    alt={`${sample.name} — real estate agent website example`}
-                    fill
-                    className="object-cover object-top"
-                    sizes="(max-width: 1024px) 100vw, 50vw"
-                  />
-                </a>
-                {sample.awardBadges?.length ? (
-                  <AwardBadgeRow
-                    badges={sample.awardBadges}
-                    className="pointer-events-none absolute -left-5 -top-5 z-20 sm:-left-8 sm:-top-8 lg:-left-11 lg:-top-9"
-                    imgClassName="h-24 drop-shadow-[0_12px_32px_rgba(15,15,15,0.28)] sm:h-[7.33rem] lg:h-[8.67rem]"
-                  />
-                ) : null}
-              </div>
-            </article>
-          ))}
+              <p className="text-[11px] uppercase tracking-[0.25em] text-[var(--color-ink-400)] font-serif">
+                {WEBSITE_SAMPLES.length} live sites
+              </p>
+            </div>
+            <div className="grid grid-cols-1 gap-x-10 gap-y-20 lg:grid-cols-2 lg:gap-x-14 lg:gap-y-24">
+              {WEBSITE_SAMPLES.map((sample, i) => (
+                <SampleCard
+                  key={sample.id}
+                  sample={sample}
+                  index={i}
+                  total={WEBSITE_SAMPLES.length}
+                  altSuffix="real estate agent website example"
+                />
+              ))}
+            </div>
           </div>
         </section>
 
         {/* Single-property Websites */}
         <section className="py-16 md:py-24 bg-[var(--color-ink-100)]">
           <div className="container-max">
-            <p className="text-[11px] uppercase tracking-[0.25em] text-[var(--color-ink-400)] font-serif mb-2 px-6 sm:px-10 md:px-0">Single-property Websites</p>
-            <h2 className="text-2xl sm:text-3xl font-serif font-light text-[var(--color-off-black)] tracking-tight mb-16 px-6 sm:px-10 md:px-0">Dedicated sites built for individual listings.</h2>
-          </div>
-          <div className="container-max space-y-0">
-          {PROPERTY_WEBSITES.map((sample) => (
-            <article
-              key={sample.id}
-              className="grid grid-cols-1 lg:grid-cols-2 gap-0 items-stretch overflow-visible mb-24 md:mb-32 last:mb-0"
-            >
-              <div
-                className={`flex flex-col justify-center px-6 sm:px-10 md:px-16 lg:px-20 xl:px-28 py-16 lg:py-24 order-2 ${
-                  sample.imageRight ? 'lg:order-1' : 'lg:order-2'
-                }`}
-              >
-                <p className="text-[11px] uppercase tracking-[0.25em] text-[var(--color-ink-400)] font-serif mb-4">
-                  {sample.subheading}
-                </p>
-                <h3 className="text-2xl sm:text-3xl md:text-4xl font-serif font-light text-[var(--color-off-black)] mb-6 tracking-tight leading-[1.15]">
-                  {sample.name}
-                </h3>
-                <p className="text-[15px] sm:text-base text-[var(--color-ink-300)] font-serif leading-[1.7] max-w-xl">
-                  {sample.description}
-                </p>
-                <a
-                  href={sample.url}
-                  target="_blank"
-                  rel="nofollow noopener noreferrer"
-                  className="mt-8 text-[11px] uppercase tracking-[0.25em] text-[var(--color-off-black)] font-serif hover:opacity-60 transition-opacity border-b border-[var(--color-off-black)] pb-1 w-fit"
-                >
-                  Visit site
-                </a>
-              </div>
-              <a
-                href={sample.url}
-                target="_blank"
-                rel="nofollow noopener noreferrer"
-                className={`relative min-h-[320px] sm:min-h-[400px] lg:min-h-[480px] overflow-hidden rounded-2xl bg-[var(--color-ink-200)] order-1 m-6 sm:m-10 lg:m-12 ${
-                  sample.imageRight ? 'lg:order-2' : 'lg:order-1'
-                }`}
-              >
-                <Image
-                  src={sample.image}
-                  alt={`${sample.name} — single-property website example`}
-                  fill
-                  className="object-cover object-top"
-                  sizes="(max-width: 1024px) 100vw, 50vw"
+            <div className="mb-14 md:mb-20">
+              <p className="text-[11px] uppercase tracking-[0.25em] text-[var(--color-ink-400)] font-serif mb-2">Single-property Websites</p>
+              <h2 className="text-2xl sm:text-3xl font-serif font-light text-[var(--color-off-black)] tracking-tight">Dedicated sites built for individual listings.</h2>
+            </div>
+            <div className="grid grid-cols-1 gap-x-10 gap-y-20 lg:grid-cols-2 lg:gap-x-14">
+              {PROPERTY_WEBSITES.map((sample, i) => (
+                <SampleCard
+                  key={sample.id}
+                  sample={sample}
+                  index={i}
+                  total={PROPERTY_WEBSITES.length}
+                  altSuffix="single-property website example"
                 />
-              </a>
-            </article>
-          ))}
+              ))}
+            </div>
           </div>
         </section>
 
