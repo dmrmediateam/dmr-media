@@ -95,22 +95,12 @@ const nextConfig = {
       { source: '/website-and-seo', destination: '/real-estate-website-design', permanent: true },
       { source: '/seo-consulting', destination: '/seo-optimization', permanent: true },
       { source: '/services/paid-media', destination: '/google-ads-management', permanent: true },
-      // Rebranded MLSs: the legacy page now lives under the MLS's current name.
+      // MLS pages retired (2026-12-22): the hub, every per-MLS page and every state page 301 to the IDX
+      // website service page in one hop. Pattern rule, so it also covers URLs that were never in the sitemap.
+      // Templates and data stay in the repo, so removing this rule brings the pages back.
       {
-        source: '/mls-integrations/hudson-mls',
-        destination: '/mls-integrations/onekey-mls-okmls',
-        permanent: true,
-      },
-      {
-        source: '/mls-integrations/triangle-mls-tmls',
-        destination: '/mls-integrations/doorify-mls-dmls',
-        permanent: true,
-      },
-      // MLS removal rollout, wave 1 (2026-12-18): every state page folds into the hub. Pattern rule, so it
-      // also covers state URLs that were never in the sitemap. Per-MLS pages (/mls-integrations/<slug>) stay live.
-      {
-        source: '/mls-integrations/state/:slug*',
-        destination: '/mls-integrations',
+        source: '/mls-integrations/:path*',
+        destination: '/services/agent-websites',
         statusCode: 301,
       },
       {
@@ -180,6 +170,58 @@ const nextConfig = {
         source: '/blog/top-real-estate-marketing-agencies-2025',
         destination: '/blog/best-real-estate-marketing-agencies',
         permanent: true,
+      },
+      // Blog posts retired 2026-12-22 (zero-click cleanup). Each 301s to the closest live post;
+      // the one with no close match goes to the homepage. The posts are unpublished in Sanity, not deleted.
+      {
+        source: '/blog/how-to-get-leads-in-real-estate-for-free',
+        destination: '/blog/how-to-get-leads-as-a-real-estate-agent',
+        statusCode: 301,
+      },
+      {
+        source: '/blog/how-real-estate-agents-can-leverage-ai-to-generate-more-business-in-2026',
+        destination: '/blog/chatgpt-for-real-estate-agents',
+        statusCode: 301,
+      },
+      {
+        source: '/blog/how-real-estate-agents-can-show-up-in-ai-overviews',
+        destination: '/blog/how-to-utilize-geo-for-real-estate-agents',
+        statusCode: 301,
+      },
+      {
+        source: '/blog/google-for-realtors',
+        destination: '/blog/real-estate-agent-google-my-business-listing',
+        statusCode: 301,
+      },
+      {
+        source: '/blog/sierra-interactive-reviews-and-seo',
+        destination: '/blog/top-crm-for-real-estate',
+        statusCode: 301,
+      },
+      {
+        source: '/blog/start-2026-strong-with-the-top-luxury-real-estate-marketing-trends',
+        destination: '/blog/best-10-luxury-real-estate-marketing-tactics-for-2026',
+        statusCode: 301,
+      },
+      {
+        source: '/blog/supply-demand-mastering-your-local-real-estate-market-as-a-realtor',
+        destination: '/blog/mastering-your-local-real-estate-market-as-a-realtor',
+        statusCode: 301,
+      },
+      {
+        source: '/blog/real-estate-follow-up-system',
+        destination: '/blog/ai-follow-up-system-for-real-estate',
+        statusCode: 301,
+      },
+      {
+        source: '/blog/the-difference-between-a-realtor-and-a-real-estate-agent',
+        destination: '/blog/types-of-real-estate-agents',
+        statusCode: 301,
+      },
+      {
+        source: '/blog/real-estate-license-reciprocity-chart',
+        destination: '/',
+        statusCode: 301,
       },
       {
         source: '/ads',

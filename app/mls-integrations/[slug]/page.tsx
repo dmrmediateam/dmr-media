@@ -17,7 +17,8 @@ const BASE = 'https://www.dmrmedia.org'
 export const dynamicParams = false
 
 export function generateStaticParams() {
-  return listMls().map((e) => ({ slug: e.slug }))
+  // Retired: every /mls-integrations URL 301s to /services/agent-websites (next.config.js), so nothing is prebuilt.
+  return []
 }
 
 function seoTitle(entry: MlsEntry) {

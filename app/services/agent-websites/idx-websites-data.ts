@@ -130,7 +130,6 @@ export const IDX_PROCESS = {
 export const IDX_FURTHER_READING = [
   { label: 'iHomefinder vs IDX Broker: which IDX provider fits you', href: '/blog/ihomefinder-vs-idx-broker-in-2026' },
   { label: 'Showcase IDX reviews: the SEO-friendly IDX option', href: '/blog/showcase-idx-reviews' },
-  { label: 'Which MLSs we connect to', href: '/mls-integrations' },
   { label: 'Real estate website design', href: '/real-estate-website-design' },
   { label: 'Real estate website examples & templates', href: '/real-estate-agent-website-samples' },
   { label: 'Single property websites', href: '/single-property-websites' },

@@ -472,19 +472,6 @@ export const contentRegistry: ContentEntry[] = [
     changeFrequency: 'monthly',
   },
 
-  {
-    slug: '/mls-integrations',
-    title: 'MLS Integrations: Every MLS We Support | DMR Media',
-    description:
-      'The MLSs DMR Media connects through IDX Broker, listed by state. Search for your MLS and see how feed approval and broker sign-off work.',
-    publishDate: '2026-04-01',
-    modifiedDate: '2026-12-18',
-    category: 'MLS',
-    tags: ['MLS integrations', 'MLS IDX integration', 'IDX Broker MLS coverage', 'supported MLS list'],
-    priority: 0.65,
-    changeFrequency: 'monthly',
-  },
-
   // ─── Legal / Utility ────────────────────────────────────────────────────────
   {
     slug: '/privacy-policy',

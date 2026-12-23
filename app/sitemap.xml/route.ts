@@ -1,7 +1,6 @@
 import { NextResponse } from 'next/server';
 import { getAllBlogPosts } from '@/data/blogPosts';
 import { getAllAuthorSlugs } from '@/data/authors';
-import { listIndexableMls } from '@/data/mlsRegistry';
 import { contentRegistry } from '@/lib/content-registry';
 
 /**
@@ -56,16 +55,7 @@ export async function GET() {
 
   const urls: UrlEntry[] = [...staticUrls];
 
-  // MLS detail pages — single source of truth: data/mlsRegistry.ts (see docs/mls-directory.md).
-  // State pages are retired and 301 to the hub (next.config.js), so they are not listed.
-  for (const mls of listIndexableMls()) {
-    urls.push({
-      loc: `${baseUrl}/mls-integrations/${mls.slug}`,
-      priority: 0.55,
-      changefreq: 'monthly',
-      lastmod: today,
-    });
-  }
+  // MLS pages are retired and 301 to /services/agent-websites (next.config.js), so none are listed.
 
   try {
     const posts = await getAllBlogPosts();

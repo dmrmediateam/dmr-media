@@ -81,11 +81,6 @@ const Footer = () => {
                   </Link>
                 </li>
                 <li>
-                  <Link href="/mls-integrations" className="hover:opacity-60 transition-opacity">
-                    MLS Integrations
-                  </Link>
-                </li>
-                <li>
                   <a
                     href="https://dmrmedia.copilot.app/"
                     target="_blank"

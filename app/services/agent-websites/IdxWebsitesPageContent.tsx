@@ -91,8 +91,7 @@ export default function IdxWebsitesPageContent() {
           </dl>
           <p className="gg-body mx-auto mt-8 max-w-2xl text-center !text-sm">
             Every MLS sets its own display rules, and the IDX provider you use decides how much of your site Google can
-            read. See <Link href="/mls-integrations" className={inlineLink}>which MLSs we connect to</Link>, or compare
-            providers in{' '}
+            read. Compare providers in{' '}
             <Link href="/blog/ihomefinder-vs-idx-broker-in-2026" className={inlineLink}>
               iHomefinder vs IDX Broker
             </Link>
