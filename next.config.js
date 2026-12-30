@@ -95,6 +95,8 @@ const nextConfig = {
       { source: '/website-and-seo', destination: '/real-estate-website-design', permanent: true },
       { source: '/seo-consulting', destination: '/seo-optimization', permanent: true },
       { source: '/services/paid-media', destination: '/google-ads-management', permanent: true },
+      // Paid Google Ads landing page moved to /lp (2026-12-30); live ads and old links still point at the old URL.
+      { source: '/landing/google-ads', destination: '/lp/google-ads-management', statusCode: 301 },
       // MLS pages retired (2026-12-22): the hub, every per-MLS page and every state page 301 to the IDX
       // website service page in one hop. Pattern rule, so it also covers URLs that were never in the sitemap.
       // Templates and data stay in the repo, so removing this rule brings the pages back.

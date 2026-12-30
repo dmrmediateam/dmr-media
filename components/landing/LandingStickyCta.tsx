@@ -7,14 +7,18 @@ type Props = {
   /** Short reassurance under the button, e.g. the guarantee or time-to-complete. */
   hint?: string
   targetId?: string
+  /** Hide the bar while this element is on screen (e.g. the site footer), so it never covers it. */
+  hideOverSelector?: string
 }
 
 /**
  * Phone-only bottom bar that returns visitors to the hero form. It stays hidden while the
  * form is on screen so it never competes with the form itself.
  */
-export default function LandingStickyCta({ label, hint, targetId = 'hero-form' }: Props) {
-  const [visible, setVisible] = useState(false)
+export default function LandingStickyCta({ label, hint, targetId = 'hero-form', hideOverSelector }: Props) {
+  const [pastForm, setPastForm] = useState(false)
+  const [overHidden, setOverHidden] = useState(false)
+  const visible = pastForm && !overHidden
 
   useEffect(() => {
     const target = document.getElementById(targetId)
@@ -23,13 +27,22 @@ export default function LandingStickyCta({ label, hint, targetId = 'hero-form' }
     const observer = new IntersectionObserver(
       ([entry]) => {
         const scrolledPast = entry.boundingClientRect.top < 0
-        setVisible(!entry.isIntersecting && scrolledPast)
+        setPastForm(!entry.isIntersecting && scrolledPast)
       },
       { threshold: 0 }
     )
     observer.observe(target)
     return () => observer.disconnect()
   }, [targetId])
+
+  useEffect(() => {
+    if (!hideOverSelector) return
+    const el = document.querySelector(hideOverSelector)
+    if (!el) return
+    const observer = new IntersectionObserver(([entry]) => setOverHidden(entry.isIntersecting), { threshold: 0 })
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [hideOverSelector])
 
   const goToForm = () => {
     const target = document.getElementById(targetId)

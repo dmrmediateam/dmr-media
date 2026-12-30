@@ -73,9 +73,21 @@ type Props = {
   body?: ReactNode
   /** Visual rendered inside the conversion hero (e.g. a website mockup). */
   heroVisual?: ReactNode
+  /** No landing header at the top of the page (used by /lp pages). */
+  hideHeader?: boolean
+  /** Keep the site's normal footer instead of the short landing footer (used by /lp pages). */
+  siteFooter?: boolean
 }
 
-export default function ChannelLandingPageContent({ config, showcase, hero, body, heroVisual }: Props) {
+export default function ChannelLandingPageContent({
+  config,
+  showcase,
+  hero,
+  body,
+  heroVisual,
+  hideHeader = false,
+  siteFooter = false,
+}: Props) {
   const {
     formName,
     formConfig,
@@ -105,21 +117,21 @@ export default function ChannelLandingPageContent({ config, showcase, hero, body
     const nav = document.querySelector('nav[data-site-nav]') as HTMLElement | null
     const footer = document.querySelector('footer[data-site-footer]') as HTMLElement | null
     if (nav) nav.style.display = 'none'
-    if (footer) footer.style.display = 'none'
+    if (footer && !siteFooter) footer.style.display = 'none'
     return () => {
       if (nav) nav.style.display = ''
-      if (footer) footer.style.display = ''
+      if (footer && !siteFooter) footer.style.display = ''
     }
-  }, [])
+  }, [siteFooter])
 
   return (
     <div className="google-general-landing min-h-screen bg-[var(--surface-base)] text-[var(--color-off-black)]">
-      <ChannelLandingHeader applyLabel={headerApplyLabel} />
+      {hideHeader ? null : <ChannelLandingHeader applyLabel={headerApplyLabel} />}
 
       {hero ? (
         hero
       ) : heroLayout === 'conversion' ? (
-        <GoogleGeneralHero config={config} visual={heroVisual} />
+        <GoogleGeneralHero config={config} visual={heroVisual} compactTop={hideHeader} />
       ) : (
         <section
           id="top"
@@ -324,14 +336,20 @@ export default function ChannelLandingPageContent({ config, showcase, hero, body
         </>
       )}
 
-      <footer className="border-t border-[var(--color-ink-200)] bg-white pb-32 pt-10 lg:pb-10">
-        <div className="container-max flex flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6">
-          <p className="font-serif text-sm tracking-[0.2em] text-[var(--color-off-black)]">DMR MEDIA</p>
-          <p className="gg-eyebrow !text-xs">Distinguished Marketing for Real Estate</p>
-        </div>
-      </footer>
+      {siteFooter ? null : (
+        <footer className="border-t border-[var(--color-ink-200)] bg-white pb-32 pt-10 lg:pb-10">
+          <div className="container-max flex flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6">
+            <p className="font-serif text-sm tracking-[0.2em] text-[var(--color-off-black)]">DMR MEDIA</p>
+            <p className="gg-eyebrow !text-xs">Distinguished Marketing for Real Estate</p>
+          </div>
+        </footer>
+      )}
 
-      <LandingStickyCta label={headerApplyLabel ?? 'Apply now'} hint={formConfig?.footnote} />
+      <LandingStickyCta
+        label={headerApplyLabel ?? 'Apply now'}
+        hint={formConfig?.footnote}
+        hideOverSelector={siteFooter ? 'footer[data-site-footer]' : undefined}
+      />
     </div>
   )
 }

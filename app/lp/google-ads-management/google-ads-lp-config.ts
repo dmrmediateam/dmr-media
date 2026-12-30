@@ -7,9 +7,9 @@ const adsCaseStudies = ADS_CASE_STUDY_ORDER.map((id) => channelLandingCaseStudie
   (c): c is (typeof channelLandingCaseStudies)[number] => Boolean(c)
 )
 
-export const googleAdsLandingConfig: ChannelLandingConfig = {
-  path: '/landing/google-ads',
-  formName: 'landing-google-ads-modal',
+export const googleAdsLpConfig: ChannelLandingConfig = {
+  path: '/lp/google-ads-management',
+  formName: 'lp-google-ads-management',
   headerApplyLabel: 'Claim the guarantee',
   heroLayout: 'conversion',
   formConfig: {
@@ -22,22 +22,22 @@ export const googleAdsLandingConfig: ChannelLandingConfig = {
     fieldSet: 'full',
   },
   heroTitleSegments: [
-    { text: 'We Build You a Google Ads System That Generates Qualified Leads in 2 Weeks, ' },
-    { text: 'or We Refund You Everything', italic: true },
-    { text: '.' },
+    { text: '#1 Ranked Google Ads for Real Estate' },
   ],
   heroTitleEmphasis: '',
   heroIntro: '',
+  // Guarantee wording follows Section 3 of the service terms (app/stripe/terms-of-service): qualified buyer and
+  // seller leads in the CRM within 14 days of campaigns going live, ad-spend refund capped at $2,000, with conditions.
   heroIntroShort:
-    'Unlike other agencies, we put our money where our mouth is: qualified buyer and seller leads in your CRM within 14 days, or we refund your fee and your ad spend.',
+    'We guarantee qualified leads: buyer and seller leads in your CRM within 14 days of your campaigns going live, or we refund your fee and up to $2,000 of ad spend. Terms apply.',
   heroIntroParagraphs: [
     [
       {
-        text: 'Unlike other agencies, we put our money where our mouth is. You get campaigns built for luxury price points, our exact follow-up scripts and cadence, and a system that puts ',
+        text: 'Unlike other agencies, we put our money where our mouth is: we guarantee qualified leads. You get campaigns built for luxury price points, our exact follow-up scripts and cadence, and a system that puts ',
       },
-      { text: 'qualified buyer and seller leads in your CRM within 14 days', italic: true },
+      { text: 'qualified buyer and seller leads in your CRM within 14 days of your campaigns going live', italic: true },
       {
-        text: ', or we refund your fee and your ad spend. If you want buyers and sellers filling your pipeline, go with the team that ',
+        text: ', or we refund your fee and up to $2,000 of ad spend (terms apply). If you want buyers and sellers filling your pipeline, go with the team that ',
       },
       { text: 'actually makes that happen', italic: true },
       { text: '.' },
@@ -193,10 +193,10 @@ export const googleAdsLandingConfig: ChannelLandingConfig = {
 
   ],
   metadata: {
-    title: 'Google Ads That Generate Leads in 2 Weeks, Guaranteed | DMR Media',
+    title: '#1 Ranked Google Ads for Real Estate | DMR Media',
     description:
-      'We build you a Google Ads system that generates qualified leads in 2 weeks, or we refund you everything. Built for luxury agents and teams.',
-    openGraphTitle: 'Qualified Leads in 2 Weeks, or We Refund You | DMR Media',
+      'Google Ads for real estate agents and teams, with guaranteed qualified buyer and seller leads in your CRM within 14 days of launch, or a refund under our guarantee terms.',
+    openGraphTitle: '#1 Ranked Google Ads for Real Estate | DMR Media',
     openGraphDescription:
       'A Google Ads system with our exact follow-up scripts, qualified buyer & seller leads in your CRM in 14 days, or we refund you.',
   },

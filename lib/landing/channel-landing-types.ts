@@ -120,7 +120,7 @@ export type ChannelLandingFinalCta = {
 }
 
 export type ChannelLandingConfig = {
-  path: `/landing/${string}`
+  path: `/landing/${string}` | `/lp/${string}`
   formName: string
   /** Lower-friction form copy and fields for cold traffic. */
   formConfig?: ChannelLandingFormConfig

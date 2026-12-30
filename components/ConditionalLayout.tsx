@@ -7,11 +7,14 @@ import ApplyModal from '@/components/ApplyModal'
 
 export default function ConditionalLayout({ children }: { children: React.ReactNode }) {
   // Paid landing pages carry no site navigation: every link on them is a conversion.
-  const isLanding = usePathname()?.startsWith('/landing') ?? false
+  const pathname = usePathname()
+  const isLanding = pathname?.startsWith('/landing') ?? false
+  // /lp pages also drop the navigation, but keep the site footer.
+  const isLp = pathname?.startsWith('/lp/') ?? false
 
   return (
     <>
-      {isLanding ? null : <Navbar />}
+      {isLanding || isLp ? null : <Navbar />}
       <ApplyModal />
       <div className="min-h-screen">
         {children}

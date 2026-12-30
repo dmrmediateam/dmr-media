@@ -17,13 +17,15 @@ type Props = {
   config: ChannelLandingConfig
   /** Page-specific proof: stat band, screenshots, website examples. */
   showcase: ReactNode
+  /** Optional section between the case studies and the first inline CTA (e.g. an ROI calculator). */
+  afterProof?: ReactNode
 }
 
 /**
  * Below-the-hero order for the conversion landings: proof first, then the offer and how it works,
  * then the questions, then one last ask. Each block ends in the same CTA.
  */
-export default function ConversionLandingBody({ config, showcase }: Props) {
+export default function ConversionLandingBody({ config, showcase, afterProof }: Props) {
   const ctaLabel = config.headerApplyLabel ?? 'Get started'
 
   return (
@@ -35,6 +37,8 @@ export default function ConversionLandingBody({ config, showcase }: Props) {
         eyebrow={config.caseStudiesSection?.eyebrow}
         title={config.caseStudiesSection?.title}
       />
+
+      {afterProof ?? null}
 
       {config.inlineCta ? <InlineCtaBand cta={config.inlineCta} /> : null}
 

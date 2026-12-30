@@ -98,7 +98,13 @@ function Line({ label, value }: { label: string; value: string }) {
   )
 }
 
-export default function GoogleAdsRoiCalculator({ onApply }: { onApply: () => void }) {
+export default function GoogleAdsRoiCalculator({
+  onApply,
+  ctaLabel = 'Get my free Google Ads audit',
+}: {
+  onApply: () => void
+  ctaLabel?: string
+}) {
   const ids = useId()
   const [v, setV] = useState(DEFAULTS)
   // Cost per lead follows the sale price until the visitor types their own.
@@ -207,7 +213,7 @@ export default function GoogleAdsRoiCalculator({ onApply }: { onApply: () => voi
               onClick={onApply}
               className="mt-6 inline-flex min-h-[48px] w-full items-center justify-center rounded-full bg-white px-8 font-serif text-[11px] uppercase tracking-[0.2em] text-[var(--color-off-black)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-white/90 hover:shadow-md motion-reduce:hover:translate-y-0"
             >
-              Get my free Google Ads audit
+              {ctaLabel}
             </button>
           </div>
         </div>
