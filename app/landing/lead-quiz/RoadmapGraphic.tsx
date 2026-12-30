@@ -39,8 +39,17 @@ export function StageIcon({ slug, className = 'h-6 w-6' }: { slug: StageSlug; cl
  * The four-stage roadmap: a track with one dot per stage, and a card under each.
  * `current` is the highlighted stage (Stage 1 on the quiz page; the visitor's
  * own stage on their result, with a "You're here" tag when `youAreHere` is set).
+ * `phases` swaps the line under a stage name, for alternate-angle copies of the quiz page.
  */
-export default function RoadmapGraphic({ current = 'foundation', youAreHere = false }: { current?: StageSlug; youAreHere?: boolean }) {
+export default function RoadmapGraphic({
+  current = 'foundation',
+  youAreHere = false,
+  phases,
+}: {
+  current?: StageSlug
+  youAreHere?: boolean
+  phases?: Partial<Record<StageSlug, string>>
+}) {
   return (
     <div className="mx-auto max-w-5xl">
       <div className="hidden grid-cols-4 lg:grid">
@@ -79,7 +88,7 @@ export default function RoadmapGraphic({ current = 'foundation', youAreHere = fa
                 <StageIcon slug={s.slug} className="h-6 w-6 sm:h-7 sm:w-7" />
               </span>
               <p className={`gg-display mt-3 text-xl font-light leading-tight sm:mt-4 sm:text-2xl ${on ? '!text-white' : ''}`}>{s.name}</p>
-              <p className={`gg-body mt-1 !text-xs !leading-snug sm:!text-sm ${on ? '!text-white/75' : '!text-[var(--gg-text-muted)]'}`}>{s.phase}</p>
+              <p className={`gg-body mt-1 !text-xs !leading-snug sm:!text-sm ${on ? '!text-white/75' : '!text-[var(--gg-text-muted)]'}`}>{phases?.[s.slug] ?? s.phase}</p>
             </li>
           )
         })}

@@ -23,7 +23,7 @@ export default function LeadQuizPage() {
 
       <main className="px-4 pt-28 sm:px-6 sm:pt-36">
         <section id="hero-form" className="mx-auto max-w-2xl scroll-mt-28 text-center">
-          <p className="gg-eyebrow gg-eyebrow--strong">60-second quiz</p>
+          <p className="gg-eyebrow gg-eyebrow--strong">Agents doing $10M+ volume per year</p>
           <h1 className="gg-display mt-4 text-[2.4rem] font-light leading-[1.06] tracking-tight sm:text-5xl md:text-[3.5rem]">
             Where&apos;s your next <em className="italic">$10M in volume</em> coming from?
           </h1>
