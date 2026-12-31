@@ -52,12 +52,15 @@ export function getAuthorLongParagraphs(author: Pick<TeamAuthor, 'longDescriptio
   return fallback ? [fallback] : []
 }
 
+/** Profiles that no longer have a page: left out of /about, the sitemap and static params. Their URLs 301 in next.config.js. */
+const RETIRED_AUTHOR_SLUGS = new Set(['alex'])
+
 export async function getTeamAuthors(): Promise<TeamAuthor[]> {
   const query = `*[_type == "author" && defined(slug.current) && featuredOnAbout != false] | order(sortOrder asc, name asc) ${AUTHOR_FIELDS}`
 
   try {
     const authors = await client.fetch<TeamAuthor[]>(query)
-    return Array.isArray(authors) ? authors.filter((a) => a.slug) : []
+    return Array.isArray(authors) ? authors.filter((a) => a.slug && !RETIRED_AUTHOR_SLUGS.has(a.slug)) : []
   } catch (error) {
     console.error('Error fetching team authors:', error)
     return []
@@ -65,6 +68,7 @@ export async function getTeamAuthors(): Promise<TeamAuthor[]> {
 }
 
 export async function getAuthorBySlug(slug: string): Promise<TeamAuthor | null> {
+  if (RETIRED_AUTHOR_SLUGS.has(slug)) return null
   const query = `*[_type == "author" && slug.current == $slug][0] ${AUTHOR_FIELDS}`
 
   try {
@@ -81,7 +85,7 @@ export async function getAllAuthorSlugs(): Promise<string[]> {
 
   try {
     const rows = await client.fetch<Array<{ slug: string }>>(query)
-    return rows.map((row) => row.slug).filter(Boolean)
+    return rows.map((row) => row.slug).filter((slug) => Boolean(slug) && !RETIRED_AUTHOR_SLUGS.has(slug))
   } catch (error) {
     console.error('Error fetching author slugs:', error)
     return []

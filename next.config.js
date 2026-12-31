@@ -246,6 +246,17 @@ const nextConfig = {
         destination: '/',
         permanent: true,
       },
+      // Retired team profile (also filtered out in data/authors.ts).
+      {
+        source: '/about/alex',
+        destination: '/',
+        statusCode: 301,
+      },
+      {
+        source: '/about-us/alex',
+        destination: '/',
+        statusCode: 301,
+      },
       // Team profiles consolidated on /about
       {
         source: '/about-us',
