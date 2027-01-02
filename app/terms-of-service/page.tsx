@@ -4,6 +4,14 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Terms of Service | DMR Media',
   description: 'Terms of Service for DMR Media LLC — the terms governing use of our website and marketing services.',
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: {
+      index: false,
+      follow: false,
+    },
+  },
 };
 
 const LAST_UPDATED = 'August 19, 2026';

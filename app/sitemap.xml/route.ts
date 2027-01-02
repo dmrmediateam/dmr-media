@@ -92,6 +92,8 @@ export async function GET() {
       !entry.loc.includes('/brokerages') &&
       !entry.loc.includes('/directory') &&
       !entry.loc.includes('/about-us') &&
+      // Terms pages are noindex, so they stay out of the sitemap.
+      !entry.loc.endsWith('/terms-of-service') &&
       !isRemovedServiceLocationUrl(entry.loc, baseUrl),
   );
 

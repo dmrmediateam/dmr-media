@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_UPDATED = 'December 17, 2026';
+const LAST_UPDATED = 'January 2, 2027';
 
 export default function StripeTermsOfServicePage() {
   return (
@@ -469,7 +469,7 @@ export default function StripeTermsOfServicePage() {
                 <h3 className="text-xl font-serif font-light text-off-black mb-3 mt-6">11. Property Marketing Fee, Term and Ad Spend</h3>
                 <ul className="list-disc pl-6 space-y-2">
                   <li>
-                    <strong>Fee:</strong> <strong>$2,850 USD</strong> per property, paid in full in advance through
+                    <strong>Fee:</strong> the per-property fee shown on your invoice, paid in full in advance through
                     Stripe before work begins.
                   </li>
                   <li>
@@ -479,14 +479,14 @@ export default function StripeTermsOfServicePage() {
                   <li>
                     <strong>What&apos;s included:</strong> DMR Media sets up and manages{' '}
                     <strong>Google Ads and Meta (Facebook and Instagram) ads</strong> for the property for the full
-                    campaign term. <strong>The first $1,000 of ad spend comes out of the $2,850 fee</strong>; DMR Media
-                    places it across those platforms on your behalf. The remaining <strong>$1,850</strong> covers
-                    campaign setup, ad creative, and management, plus any deliverables listed on your invoice or
-                    proposal.
+                    campaign term. <strong>The fee includes a starting amount of ad spend, shown on your invoice or
+                    proposal</strong>; DMR Media places it across those platforms on your behalf. The rest of the fee
+                    covers campaign setup, ad creative, and management, plus any deliverables listed on your invoice
+                    or proposal.
                   </li>
                   <li>
-                    <strong>Additional ad spend is billed only at your request.</strong> Any spend beyond the first
-                    $1,000 is added only when you request it, and it is billed to you separately. The
+                    <strong>Additional ad spend is billed only at your request.</strong> Any spend beyond the included
+                    amount is added only when you request it, and it is billed to you separately. The
                     payment surcharges in Section 5 apply to those payments.
                   </li>
                   <li>
