@@ -26,7 +26,7 @@ type ClosingCopy = { eyebrow: string; title: string; body: string; ctaLabel: str
 
 const DEFAULT_CLOSING: ClosingCopy = {
   eyebrow: '60 seconds',
-  title: 'Find out where your next $10M is coming from',
+  title: 'Find out where your next $20M is coming from',
   body: 'Answer eight quick questions and get a roadmap tailored to your stage, your market, and your answers.',
   ctaLabel: 'Start the quiz',
 }

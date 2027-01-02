@@ -1,5 +1,5 @@
 /**
- * The "Where's your next $10M in volume coming from?" quiz: questions, the
+ * The "Where's your next $20M in volume coming from?" quiz: questions, the
  * stage each agent lands in, and the recommendations tailored to their answers.
  *
  * The stage comes from annual sales volume alone; every other answer tailors

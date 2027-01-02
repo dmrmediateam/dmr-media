@@ -25,7 +25,7 @@ export default function LeadQuizPage() {
         <section id="hero-form" className="mx-auto max-w-2xl scroll-mt-28 text-center">
           <p className="gg-eyebrow gg-eyebrow--strong">Agents doing $10M+ volume per year</p>
           <h1 className="gg-display mt-4 text-[2.4rem] font-light leading-[1.06] tracking-tight sm:text-5xl md:text-[3.5rem]">
-            Where&apos;s your next <em className="italic">$10M in volume</em> coming from?
+            Where&apos;s your next <em className="italic">$20M in volume</em> coming from?
           </h1>
           <p className="gg-body gg-body-lg mx-auto mt-5 max-w-xl">
             Take the 60-second quiz to find out exactly where to focus in 2026.
