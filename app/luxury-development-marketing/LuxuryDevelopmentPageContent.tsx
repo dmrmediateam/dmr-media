@@ -11,6 +11,7 @@ import Testimonials from '@/components/Testimonials'
 import { SeoLandingStickyPrimaryCta } from '@/components/SeoLandingHeroPrimaryCta'
 import DevelopmentProofSection from './DevelopmentProofSection'
 import { devDeliverables, devVsAlternatives, FAQ_ITEMS, processPhases, stakesThree } from './luxury-development-data'
+import StartingAtPrice from '@/components/service/StartingAtPrice'
 
 const APPLY_FORM = 'luxury-development-marketing-apply'
 
@@ -412,6 +413,7 @@ export default function LuxuryDevelopmentPageContent() {
             ))}
           </div>
         </div>
+        <StartingAtPrice />
       </section>
 
       <section

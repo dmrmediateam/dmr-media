@@ -4,6 +4,7 @@ import type { Metadata } from 'next';
 import ContactForm from '@/components/ContactForm';
 import ClientLogosSlider from '@/components/ClientLogosSlider';
 import SEOWrapper from '@/components/SEOWrapper';
+import StartingAtPrice from '@/components/service/StartingAtPrice'
 
 const BASE = 'https://www.dmrmedia.org';
 
@@ -555,6 +556,7 @@ export default function AnalyticsReportingPage() {
                 ))}
               </dl>
             </div>
+            <StartingAtPrice />
           </section>
 
           <div id="contact">

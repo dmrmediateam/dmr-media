@@ -19,6 +19,7 @@ import {
   stakesThree,
   FAQ_ITEMS,
 } from './seller-lead-data'
+import StartingAtPrice from '@/components/service/StartingAtPrice'
 
 const APPLY_FORM = 'seller-lead-generation-apply'
 
@@ -487,6 +488,7 @@ export default function SellerLeadGenerationPageContent() {
             ))}
           </div>
         </div>
+        <StartingAtPrice />
       </section>
 
       <section

@@ -13,6 +13,7 @@ import {
   SEO_LANDING_HERO_PRIMARY_CTA_CLASSNAME,
   SeoLandingStickyPrimaryCta,
 } from '@/components/SeoLandingHeroPrimaryCta'
+import StartingAtPrice from '@/components/service/StartingAtPrice'
 
 // ── Exported types (imported by data files) ───────────────────────────────────
 
@@ -611,6 +612,7 @@ export default function ServicePageTemplate({ data }: { data: ServicePageData })
             ))}
           </div>
         </div>
+        <StartingAtPrice />
       </section>
 
       {/* ── Final CTA ── */}

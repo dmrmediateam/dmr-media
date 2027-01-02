@@ -1,6 +1,7 @@
 'use client'
 
 import Image from 'next/image'
+import StartingAtPrice from '@/components/service/StartingAtPrice'
 import Link from 'next/link'
 import { SeoReveal } from '@/app/seo-optimization/SeoReveal'
 import { AI_ANSWERS, BRAND_BUILDS, LaptopHero } from '@/app/landing/website-development/WebsiteDevBody'
@@ -311,6 +312,7 @@ export default function IdxWebsitesPageContent() {
       </FeatureSection>
 
       <LandingFaq items={IDX_FAQ} />
+      <StartingAtPrice className="py-10" />
 
       {/* Internal links for readers still researching. */}
       <section className="border-b border-[var(--color-ink-200)] bg-[var(--surface-base)] py-14 md:py-20" aria-labelledby="idx-reading-heading">

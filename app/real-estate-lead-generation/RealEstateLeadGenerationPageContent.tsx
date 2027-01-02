@@ -19,6 +19,7 @@ import {
   stakesThree,
   FAQ_ITEMS,
 } from './lead-generation-data'
+import StartingAtPrice from '@/components/service/StartingAtPrice'
 
 const APPLY_FORM = 'real-estate-lead-generation-apply'
 
@@ -501,6 +502,7 @@ export default function RealEstateLeadGenerationPageContent() {
             ))}
           </div>
         </div>
+        <StartingAtPrice />
       </section>
 
       <section

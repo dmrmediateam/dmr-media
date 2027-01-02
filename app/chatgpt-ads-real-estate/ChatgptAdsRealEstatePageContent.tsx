@@ -18,6 +18,7 @@ import {
   stakesThree,
   FAQ_ITEMS,
 } from './chatgpt-ads-data'
+import StartingAtPrice from '@/components/service/StartingAtPrice'
 
 const APPLY_FORM = 'chatgpt-ads-real-estate-apply'
 
@@ -483,6 +484,7 @@ export default function ChatgptAdsRealEstatePageContent() {
             ))}
           </div>
         </div>
+        <StartingAtPrice />
       </section>
 
       <section

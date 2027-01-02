@@ -22,6 +22,7 @@ import {
   stakesThree,
   websiteDeliverables,
 } from './website-design-data'
+import StartingAtPrice from '@/components/service/StartingAtPrice'
 
 const APPLY_FORM = 'real-estate-website-design-apply'
 const PRIMARY_CTA = 'Get my website proposal'
@@ -601,6 +602,7 @@ export default function RealEstateWebsiteDesignPageContent() {
             ))}
           </div>
         </div>
+        <StartingAtPrice />
       </section>
 
       <section

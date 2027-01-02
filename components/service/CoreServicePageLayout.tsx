@@ -19,6 +19,7 @@ import VideoTestimonials from '@/components/VideoTestimonials'
 import ServiceStats from '@/components/service/ServiceStats'
 import Testimonials from '@/components/Testimonials'
 import { SeoLandingStickyPrimaryCta } from '@/components/SeoLandingHeroPrimaryCta'
+import StartingAtPrice from '@/components/service/StartingAtPrice'
 
 type Card = { readonly title: string; readonly subtitle: string; readonly body: string }
 type Item = { readonly title: string; readonly body: string }
@@ -441,6 +442,7 @@ export default function CoreServicePageLayout({ config: c }: { config: CoreServi
             ))}
           </div>
         </div>
+        <StartingAtPrice />
       </section>
 
       {/* Final CTA */}

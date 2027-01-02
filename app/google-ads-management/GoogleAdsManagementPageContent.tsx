@@ -22,6 +22,7 @@ import {
   serviceStats,
   stakesThree,
 } from './google-ads-data'
+import StartingAtPrice from '@/components/service/StartingAtPrice'
 
 const APPLY_FORM = 'google-ads-management-apply'
 
@@ -536,6 +537,7 @@ export default function GoogleAdsManagementPageContent() {
             )
           })()}
         </div>
+        <StartingAtPrice />
       </section>
 
       <section

@@ -7,6 +7,7 @@ import { SeoReveal } from '@/app/seo-optimization/SeoReveal'
 import HomeDevelopments from '@/components/home/HomeDevelopments'
 import { metadataFromRegistry } from '@/lib/content-registry'
 import ServicesApplyButton from './ServicesApplyButton'
+import StartingAtPrice from '@/components/service/StartingAtPrice'
 
 export const metadata: Metadata = metadataFromRegistry('/services')
 
@@ -426,6 +427,7 @@ export default function ServicesPage() {
               </div>
             </SeoReveal>
           </div>
+          <StartingAtPrice />
         </section>
       </main>
     </SEOWrapper>
